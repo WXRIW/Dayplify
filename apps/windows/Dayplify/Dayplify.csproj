@@ -1,0 +1,93 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows10.0.19041.0</TargetFramework>
+    <TargetPlatformMinVersion>10.0.17763.0</TargetPlatformMinVersion>
+    <!-- Project the optional InputHapticsManager API without raising the minimum OS. -->
+    <WindowsSdkPackageVersion>10.0.28000.87</WindowsSdkPackageVersion>
+    <DefineConstants>$(DefineConstants);DISABLE_XAML_GENERATED_MAIN</DefineConstants>
+    <RootNamespace>Dayplify</RootNamespace>
+    <Version>0.1.10-preview</Version>
+    <Product>Dayplify</Product>
+    <MicrosoftTodoClientId Condition="'$(MicrosoftTodoClientId)' == ''">74cd0121-aefb-4b96-96b5-5d41fb95eea9</MicrosoftTodoClientId>
+    <Description>Dayplify · Simplify your day</Description>
+    <CopyOutputSymbolsToPublishDirectory>false</CopyOutputSymbolsToPublishDirectory>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>Assets\Dayplify.ico</ApplicationIcon>
+    <Platforms>ARM64;x64</Platforms>
+    <Platform Condition="'$(Platform)' == '' Or '$(Platform)' == 'AnyCPU'">ARM64</Platform>
+    <RuntimeIdentifier Condition="'$(Platform)'=='ARM64'">win-arm64</RuntimeIdentifier>
+    <RuntimeIdentifier Condition="'$(Platform)'=='x64'">win-x64</RuntimeIdentifier>
+    <PlatformTarget>$(Platform)</PlatformTarget>
+    <UseWinUI>true</UseWinUI>
+    <WindowsPackageType>None</WindowsPackageType>
+    <WindowsAppSDKSelfContained>true</WindowsAppSDKSelfContained>
+    <SelfContained>false</SelfContained>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <RepoRoot>$(MSBuildThisFileDirectory)..\..\..</RepoRoot>
+    <BrandMark>$(RepoRoot)\assets\branding\Mark.svg</BrandMark>
+  </PropertyGroup>
+  <!-- The packaging script supplies RustRoot after building the whole workspace. -->
+  <PropertyGroup Condition="'$(RustRoot)' == ''">
+    <BuildRustCore>true</BuildRustCore>
+    <!-- Visual Studio can inherit a PATH that predates the rustup install. -->
+    <CargoBin Condition="'$(CARGO_HOME)' != ''">$(CARGO_HOME)\bin</CargoBin>
+    <CargoBin Condition="'$(CargoBin)' == ''">$(USERPROFILE)\.cargo\bin</CargoBin>
+    <CargoExe Condition="'$(CargoExe)' == '' and Exists('$(CargoBin)\cargo.exe')">$(CargoBin)\cargo.exe</CargoExe>
+    <CargoExe Condition="'$(CargoExe)' == ''">cargo</CargoExe>
+    <RustTarget Condition="'$(Platform)' == 'ARM64'">aarch64-pc-windows-msvc</RustTarget>
+    <RustTarget Condition="'$(Platform)' == 'x64'">x86_64-pc-windows-msvc</RustTarget>
+    <RustProfile>debug</RustProfile>
+    <RustProfile Condition="'$(Configuration)' == 'Release'">release</RustProfile>
+    <CargoProfileArgument Condition="'$(Configuration)' == 'Release'">--release</CargoProfileArgument>
+    <RustRoot>$(RepoRoot)\target\$(RustTarget)\$(RustProfile)</RustRoot>
+  </PropertyGroup>
+  <ItemGroup Condition="'$(BuildRustCore)' == 'true'">
+    <UpToDateCheckInput Include="$(RepoRoot)\Cargo.toml;$(RepoRoot)\Cargo.lock;$(RepoRoot)\crates\core\Cargo.toml;$(RepoRoot)\crates\core\src\**\*.rs" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(EnableSmokeTests)' != 'true'">
+    <Compile Remove="SmokeTests\**\*.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- Keep the library on Any CPU when publishing the app outside the solution. -->
+    <ProjectReference Include="..\Dayplify.Graph\Dayplify.Graph.csproj" SetPlatform="Platform=AnyCPU" />
+    <PackageReference Include="CommunityToolkit.WinUI.Controls.SettingsControls" Version="8.2.251219" />
+    <PackageReference Include="Microsoft.Identity.Client" Version="4.94.0" />
+    <PackageReference Include="Microsoft.Graphics.Win2D" Version="1.3.2" />
+    <PackageReference Include="Microsoft.Data.Sqlite.Core" Version="10.0.9" />
+    <PackageReference Include="SQLitePCLRaw.bundle_winsqlite3" Version="2.1.11" />
+    <AssemblyMetadata Include="MicrosoftTodoClientId" Value="$(MicrosoftTodoClientId)" Condition="'$(MicrosoftTodoClientId)' != ''" />
+    <PackageReference Include="Microsoft.WindowsAppSDK" Version="2.7.2" />
+    <PackageReference Include="Microsoft.Windows.SDK.BuildTools" Version="10.0.26100.4654" />
+    <PackageReference Include="System.Security.Cryptography.ProtectedData" Version="10.0.0" />
+    <Content Include="$(BrandMark)" Link="Assets\Mark.svg" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="$(RepoRoot)\LICENSE" Link="LICENSE" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <EmbeddedResource Include="$(BrandMark)" LogicalName="Dayplify.Mark.svg" Visible="false" />
+    <EmbeddedResource Include="Assets\MicrosoftCallback.html" LogicalName="Dayplify.MicrosoftCallback.html" />
+    <Content Include="Assets\Empty\*.svg" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="Assets\Dayplify.ico" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="$(RustRoot)\dayplify_core.dll" Link="dayplify_core.dll" CopyToOutputDirectory="IfDifferent" CopyToPublishDirectory="IfDifferent" />
+  </ItemGroup>
+  <Target Name="PrepareRustCore" BeforeTargets="PrepareForBuild" Condition="'$(DesignTimeBuild)' != 'true'">
+    <Error Condition="'$(BuildRustCore)' == 'true' and '$(RustTarget)' == ''" Text="Select the ARM64 or x64 platform." />
+    <Exec Condition="'$(BuildRustCore)' == 'true'" WorkingDirectory="$(RepoRoot)"
+          Command="&quot;$(CargoExe)&quot; build --locked -p dayplify-core --target $(RustTarget) --target-dir target $(CargoProfileArgument)" />
+    <Error Condition="!Exists('$(RustRoot)\dayplify_core.dll')" Text="Missing Rust library at $(RustRoot)\dayplify_core.dll." />
+  </Target>
+  <Target Name="ExcludeReferenceSymbols" AfterTargets="ComputeFilesToPublish" Condition="'$(CopyOutputSymbolsToPublishDirectory)' == 'false'">
+    <ItemGroup>
+      <ResolvedFileToPublish Remove="@(ResolvedFileToPublish)" Condition="'%(ResolvedFileToPublish.Extension)' == '.pdb'" />
+    </ItemGroup>
+  </Target>
+  <!-- Unpackaged Windows App SDK builds generate XBF and PRI after the SDK
+       resolves publish items. Keep the generated resources next to the EXE. -->
+  <Target Name="PublishWinUIResources" AfterTargets="Publish">
+    <ItemGroup>
+      <WinUIResource Include="$(TargetDir)**\*.xbf;$(TargetDir)$(AssemblyName).pri" />
+    </ItemGroup>
+    <Copy SourceFiles="@(WinUIResource)"
+          DestinationFiles="@(WinUIResource->'$(PublishDir)%(RecursiveDir)%(Filename)%(Extension)')" SkipUnchangedFiles="true"/>
+  </Target>
+</Project>

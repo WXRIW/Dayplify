@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Dayplify · Sign-in history and security</title>
+  <link rel="icon" href="./mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./account.css">
+  <script type="module" src="./account.js"></script>
+</head>
+<body>
+  <header>
+    <div class="container bar">
+      <div class="brand">
+        <img alt="" width="36" height="36" src="./mark.svg">
+        Dayplify
+        <span data-text="account"></span>
+      </div>
+      <a class="tasks-link" href="../web/" target="_blank" rel="noopener noreferrer" data-text="webTasks"></a>
+      <button id="language" class="quiet">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></svg>
+        <span data-text="language"></span>
+      </button>
+      <button id="logout" class="quiet" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path id="exit" d="M10 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h5M10 12h11m-5-5 5 5-5 5"/></svg>
+        <span data-text="logout"></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="login">
+    <div class="panel sign-in">
+      <div class="art" aria-hidden="true">
+        <svg viewBox="0 0 440 500" preserveAspectRatio="xMidYMid slice">
+          <defs>
+            <linearGradient id="glass" x2=".3" y2="1">
+              <stop stop-color="#c6e6ff"/><stop offset=".5" stop-color="#fff"/><stop offset="1" stop-color="#c7ddff"/>
+            </linearGradient>
+            <linearGradient id="shield" x2=".55" y2="1">
+              <stop stop-color="#5cf0c8"/><stop offset="1" stop-color="#008a7e"/>
+            </linearGradient>
+            <pattern id="grid" width="80" height="40" patternUnits="userSpaceOnUse">
+              <path fill="none" stroke="white" stroke-opacity=".12" d="M0 0l80 40M0 40 80 0"/>
+            </pattern>
+            <g id="card">
+              <rect width="214" height="202" rx="29"/>
+            </g>
+          </defs>
+          <path fill="url(#grid)" d="M0 0h440v500H0z"/>
+          <g fill="none" stroke="#d5eaff" stroke-width="1.8">
+            <circle cx="216" cy="248" r="176" opacity=".36"/>
+            <circle cx="216" cy="248" r="209" opacity=".7" stroke-dasharray="4 7"/>
+            <path d="M-4 130l112 56m213-4 127-64M-4 362l130-65m173 30 158 79"/>
+          </g>
+          <g fill="#f2fbff">
+            <circle cx="84" cy="132" r="5"/><circle cx="304" cy="96" r="4"/>
+            <circle cx="350" cy="362" r="5"/><circle cx="94" cy="418" r="5"/>
+          </g>
+          <g transform="translate(92 160) rotate(-10)">
+            <use href="#card" y="14" fill="#1842bb" opacity=".6"/>
+            <use href="#card" y="7" fill="#84b6ff"/>
+            <use href="#card" fill="url(#glass)" stroke="white" stroke-width="2"/>
+            <circle cx="107" cy="77" r="55" fill="#dfedff"/>
+            <circle cx="107" cy="62" r="22" fill="#4986f0"/>
+            <path d="M66 110q6-20 41-20t41 20a53 53 0 0 1-82 0Z" fill="#3669e8"/>
+            <path d="M55 153h104m-80 22h56" stroke="#87adeb" stroke-width="10" stroke-linecap="round"/>
+          </g>
+          <g transform="translate(317 305) rotate(9)">
+            <path d="M0-64 57-43V-5Q57 38 0 67Q-57 38-57-5V-43Z" fill="#1144aa" opacity=".4" transform="translate(0 8)"/>
+            <path d="M0-64 57-43V-5Q57 38 0 67Q-57 38-57-5V-43Z" fill="url(#shield)" stroke="#f0ffff" stroke-width="6" stroke-linejoin="round"/>
+            <path d="M-22-1l15 15 31-32" fill="none" stroke="white" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+          </g>
+        </svg>
+      </div>
+      <form id="credentials" method="post" novalidate>
+        <h1 data-text="signIn"></h1>
+        <p class="host">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><g id="server"><rect x="2" y="3" width="20" height="7" rx="2"/><rect x="2" y="14" width="20" height="7" rx="2"/><path d="M6 6.5h1M6 17.5h1"/></g></svg>
+          <bdi class="hostname"></bdi>
+        </p>
+        <label for="username" data-text="username"></label>
+        <input id="username" autocomplete="username" autocapitalize="none" spellcheck="false" maxlength="32" required disabled>
+        <label for="password" data-text="password"></label>
+        <input id="password" type="password" autocomplete="current-password" required disabled>
+        <noscript>Enable JavaScript to sign in. 请启用 JavaScript 后登录。</noscript>
+        <p id="login-error" role="alert"></p>
+        <button id="submit" class="primary" disabled>
+          <span data-text="enter"></span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+        </button>
+        <p class="note" data-text="intro"></p>
+      </form>
+    </div>
+  </main>
+
+  <main id="dashboard" class="container" hidden>
+    <div class="bar heading">
+      <div>
+        <h1 id="heading" tabindex="-1" data-text="security"></h1>
+        <p class="host">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#server"/></svg>
+          <bdi class="hostname"></bdi>
+        </p>
+      </div>
+      <div class="actions">
+        <button id="refresh">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 4v6h-6M3 20v-6h6M4 9a8.5 8.5 0 0 1 15-2l2 3m-18 4 2 3a8.5 8.5 0 0 0 15-2"/></svg>
+          <span data-text="refresh"></span>
+        </button>
+        <button id="change-password" class="primary" aria-haspopup="dialog">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10" width="16" height="12" rx="3"/><path d="M7 10V7a5 5 0 1 1 10 0v3m-5 5v2"/></svg>
+          <span data-text="change"></span>
+        </button>
+      </div>
+    </div>
+    <p id="error" role="alert"></p>
+    <p id="notice" role="status"></p>
+    <div id="details" hidden>
+      <div class="panel profile">
+        <span id="avatar" aria-hidden="true"></span>
+        <div>
+          <h2 id="name"></h2>
+          <p id="created"></p>
+        </div>
+        <button id="revoke-others" aria-haspopup="dialog">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#exit"/></svg>
+          <span data-text="others"></span>
+        </button>
+      </div>
+      <section class="panel devices" aria-labelledby="devices">
+        <div class="section-head">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="16" height="12" rx="2"/><path d="M5 20h6m-3 0v-4"/><rect x="14" y="9" width="8" height="12" rx="2" fill="var(--paper)"/></svg>
+          <h2 id="devices" data-text="sessions"></h2>
+          <span id="count"></span>
+        </div>
+        <ul id="sessions"></ul>
+        <p class="note" data-text="sessionHint"></p>
+      </section>
+      <section class="panel history" aria-labelledby="history">
+        <div class="section-head">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4v6h6M3 10a9 9 0 1 1 2 8m7-11v5l3 2"/></svg>
+          <h2 id="history" data-text="history"></h2>
+          <span data-text="timeZone"></span>
+        </div>
+        <ol id="events"></ol>
+        <p class="note" id="no-events" data-text="empty" hidden></p>
+        <button id="more" aria-controls="events" aria-expanded="false" hidden></button>
+      </section>
+    </div>
+  </main>
+
+  <template id="session">
+    <li>
+      <div class="device">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path/></svg>
+        <div>
+          <strong></strong>
+          <code></code>
+        </div>
+      </div>
+      <dl>
+        <div><dt></dt><dd></dd></div>
+        <div><dt></dt><dd></dd></div>
+        <div><dt></dt><dd></dd></div>
+      </dl>
+      <div class="session-action"></div>
+    </li>
+  </template>
+
+  <dialog id="editor" aria-labelledby="editor-title" aria-describedby="editor-note">
+    <h2 id="editor-title" data-text="change"></h2>
+    <p id="editor-note" data-text="passwordHint"></p>
+    <form id="password-form" method="post" novalidate>
+      <input id="password-username" autocomplete="username" hidden readonly>
+      <label for="current-password" data-text="currentPassword"></label>
+      <input id="current-password" type="password" autocomplete="current-password" required autofocus>
+      <label for="new-password" data-text="newPassword"></label>
+      <input id="new-password" type="password" autocomplete="new-password" aria-describedby="password-rule" required>
+      <small id="password-rule" data-text="rule"></small>
+      <label for="repeat" data-text="repeat"></label>
+      <input id="repeat" type="password" autocomplete="new-password" required>
+      <p id="form-error" role="alert"></p>
+      <div class="actions">
+        <button type="button" id="dismiss" data-text="cancel"></button>
+        <button id="save" class="primary" data-text="save"></button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="confirmation" aria-labelledby="question" aria-describedby="consequence">
+    <h2 id="question"></h2>
+    <p id="consequence"></p>
+    <div class="actions">
+      <button id="cancel" data-text="cancel" autofocus></button>
+      <button id="confirm" class="danger"></button>
+    </div>
+  </dialog>
+</body>
+</html>

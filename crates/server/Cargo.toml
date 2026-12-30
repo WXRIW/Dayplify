@@ -1,0 +1,26 @@
+[package]
+name = "dayplify-server"
+version = "0.3.0"
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+dayplify-core = { path = "../core" }
+anyhow.workspace = true
+axum = "0.8"
+serde_json.workspace = true
+serde.workspace = true
+rusqlite.workspace = true
+sha2.workspace = true
+subtle = "2"
+tempfile.workspace = true
+uuid.workspace = true
+argon2 = { version = "0.5", features = ["std"] }
+tokio = { version = "1", features = ["macros","rt-multi-thread","net","signal","sync"] }
+
+[target.'cfg(windows)'.dependencies]
+windows-service = "0.8"
+
+[dev-dependencies]
+reqwest = { version = "0.12", default-features = false, features = ["blocking", "json"] }

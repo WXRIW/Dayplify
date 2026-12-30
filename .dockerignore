@@ -1,0 +1,20 @@
+# Keep client builds, local databases, credentials and Git history off the builder.
+**
+!Cargo.toml
+!Cargo.lock
+!LICENSE
+!assets/branding/Mark.svg
+!crates/core/Cargo.toml
+!crates/core/src/**/*.rs
+!crates/server/Cargo.toml
+!crates/server/src/**/*.rs
+!crates/server/web/index.html
+!crates/server/web/admin.css
+!crates/server/web/admin.js
+!crates/server/web/account/index.html
+!crates/server/web/account/account.css
+!crates/server/web/account/account.js
+!crates/server/web/tasks/index.html
+!crates/server/web/tasks/web.css
+!crates/server/web/tasks/web.js
+!scripts/docker-entrypoint.sh

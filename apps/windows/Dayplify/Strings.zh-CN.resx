@@ -1,0 +1,319 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <data name="AccountLoadError" xml:space="preserve"><value>无法打开账号，已切换到本机空间。{0}</value></data>
+  <data name="AddAccount" xml:space="preserve"><value>添加账号</value></data>
+  <data name="LabelWithDetail" xml:space="preserve"><value>{0}（{1}）</value></data>
+  <data name="Settings" xml:space="preserve"><value>设置</value></data>
+  <data name="AppVersion" xml:space="preserve"><value>版本 {0}</value></data>
+  <data name="CopyVersion" xml:space="preserve"><value>复制版本信息</value></data>
+  <data name="VersionCopied" xml:space="preserve"><value>已复制版本信息</value></data>
+  <data name="CopyVersionFailed" xml:space="preserve"><value>无法复制版本信息，请重试。</value></data>
+  <data name="Preferences" xml:space="preserve"><value>偏好设置</value></data>
+  <data name="AppTheme" xml:space="preserve"><value>应用主题</value></data>
+  <data name="ThemeDefault" xml:space="preserve"><value>跟随系统</value></data>
+  <data name="ThemeLight" xml:space="preserve"><value>浅色</value></data>
+  <data name="ThemeDark" xml:space="preserve"><value>深色</value></data>
+  <data name="ListColorHint" xml:space="preserve"><value>背景颜色仅应用于本机的当前列表。</value></data>
+  <data name="AppReminders" xml:space="preserve"><value>应用内提醒</value></data>
+  <data name="On" xml:space="preserve"><value>开</value></data>
+  <data name="Off" xml:space="preserve"><value>关</value></data>
+  <data name="ImportData" xml:space="preserve"><value>从 To Do 导入</value></data>
+  <data name="ImportSources" xml:space="preserve"><value>Microsoft 账号或 JSON 文件</value></data>
+  <data name="OnlineImportHint" xml:space="preserve"><value>从 Microsoft To Do 选择列表，预览要导入的任务。</value></data>
+  <data name="ImportHint" xml:space="preserve"><value>选择 Graph JSON 文件，预览后再导入。</value></data>
+  <data name="PreferencesFallback" xml:space="preserve"><value>无法读取偏好设置，已使用默认值。</value></data>
+  <data name="LocalOnly" xml:space="preserve"><value>仅保存在本机</value></data>
+  <data name="SignOutPrompt" xml:space="preserve"><value>要退出账号“{0}”吗？</value></data>
+  <data name="CurrentWorkspace" xml:space="preserve"><value>当前空间</value></data>
+  <data name="ConfirmPassword" xml:space="preserve"><value>确认密码</value></data>
+  <data name="InvalidProfile" xml:space="preserve"><value>请重新登录以打开此空间。</value></data>
+  <data name="LocalWorkspace" xml:space="preserve"><value>本机空间</value></data>
+  <data name="Password" xml:space="preserve"><value>密码</value></data>
+  <data name="PasswordMismatch" xml:space="preserve"><value>两次输入的密码不一致。</value></data>
+  <data name="Register" xml:space="preserve"><value>注册</value></data>
+  <data name="RegistrationHint" xml:space="preserve"><value>用户名限 3 至 32 位，可使用英文字母、数字、点、下划线和连字符。密码需 8 至 128 个字符。请确认服务器已开放注册。</value></data>
+  <data name="RevokeFailed" xml:space="preserve"><value>本机已移除登录凭据，但未能在服务器上注销会话。</value></data>
+  <data name="SignIn" xml:space="preserve"><value>登录</value></data>
+  <data name="SignInAgain" xml:space="preserve"><value>重新登录</value></data>
+  <data name="SignInOrRegister" xml:space="preserve"><value>登录或注册</value></data>
+  <data name="SignInHint" xml:space="preserve"><value>登录后可跨设备同步。本机空间的任务会单独保留，不会上传。远程服务器请使用 HTTPS。</value></data>
+  <data name="SignOut" xml:space="preserve"><value>退出登录</value></data>
+  <data name="SignOutHint" xml:space="preserve"><value>有 {0} 项修改待同步。退出后将移除本机登录凭据。文件和修改会保留，重新登录后可继续使用。</value></data>
+  <data name="SwitchHint" xml:space="preserve"><value>每个空间的任务和附件独立保存。切换空间会保留其他账号的登录状态。</value></data>
+  <data name="SwitchWorkspace" xml:space="preserve"><value>切换空间</value></data>
+  <data name="SyncSettings" xml:space="preserve"><value>账号与同步</value></data>
+  <data name="SignInSecurity" xml:space="preserve"><value>登录记录与安全</value></data>
+  <data name="SignInSecurityHint" xml:space="preserve"><value>在浏览器中用同步账号重新登录，即可查看登录记录、管理会话或修改密码。</value></data>
+  <data name="SignInSecurityError" xml:space="preserve"><value>无法打开账号安全页面，请检查服务器地址和默认浏览器。</value></data>
+  <data name="Username" xml:space="preserve"><value>用户名</value></data>
+  <data name="WaitForAction" xml:space="preserve"><value>请在当前操作结束后再切换账号。</value></data>
+  <data name="Workspace" xml:space="preserve"><value>切换空间</value></data>
+  <data name="AddANote" xml:space="preserve"><value>添加备注</value></data>
+  <data name="AddATask" xml:space="preserve"><value>添加任务</value></data>
+  <data name="AddATaskDueToday" xml:space="preserve"><value>添加一个今天到期的任务</value></data>
+  <data name="AddDueDate" xml:space="preserve"><value>添加截止日期</value></data>
+  <data name="AddFile" xml:space="preserve"><value>添加文件</value></data>
+  <data name="AllFiles" xml:space="preserve"><value>所有文件</value></data>
+  <data name="PictureFiles" xml:space="preserve"><value>图片</value></data>
+  <data name="DocumentFiles" xml:space="preserve"><value>文档</value></data>
+  <data name="AttachmentFailure" xml:space="preserve"><value>{0}：{1}</value></data>
+  <data name="AttachmentFailures" xml:space="preserve"><value>共 {1} 个文件，{0} 个未能添加。{2}</value></data>
+  <data name="AddStep" xml:space="preserve"><value>添加步骤</value></data>
+  <data name="AddToMyDay" xml:space="preserve"><value>添加到“我的一天”</value></data>
+  <data name="AddedToMyDay" xml:space="preserve"><value>已添加到“我的一天”</value></data>
+  <data name="All" xml:space="preserve"><value>全部</value></data>
+  <data name="AllTasks" xml:space="preserve"><value>所有任务</value></data>
+  <data name="AllTasksHint" xml:space="preserve"><value>所有未完成的任务都会显示在此处。</value></data>
+  <data name="Attachment" xml:space="preserve"><value>附件</value></data>
+  <data name="AttachmentImage" xml:space="preserve"><value>图片</value></data>
+  <data name="AttachmentRemoved" xml:space="preserve"><value>此附件已在其他位置删除。</value></data>
+  <data name="AttachmentSaved" xml:space="preserve"><value>附件已保存</value></data>
+  <data name="BackgroundColor" xml:space="preserve"><value>背景颜色</value></data>
+  <data name="Cancel" xml:space="preserve"><value>取消</value></data>
+  <data name="ColorFallback" xml:space="preserve"><value>无法读取背景设置，已使用默认颜色。</value></data>
+  <data name="CompleteTask" xml:space="preserve"><value>完成任务</value></data>
+  <data name="Completed" xml:space="preserve"><value>已完成</value></data>
+  <data name="CompletedCount" xml:space="preserve"><value>已完成  {0}</value></data>
+  <data name="CompletedHint" xml:space="preserve"><value>所有已完成的任务都会显示在此处。</value></data>
+  <data name="CompletedTasks" xml:space="preserve"><value>已完成任务</value></data>
+  <data name="ConfirmImport" xml:space="preserve"><value>确认导入</value></data>
+  <data name="LocalAttachmentUnavailable" xml:space="preserve"><value>本机附件缺失或损坏，请恢复原件后重试。</value></data>
+  <data name="ContainingList" xml:space="preserve"><value>所在列表</value></data>
+  <data name="CoreUnavailable" xml:space="preserve"><value>无法连接本地核心</value></data>
+  <data name="CouldntSaveYourChanges" xml:space="preserve"><value>无法保存修改</value></data>
+  <data name="CompletedOn" xml:space="preserve"><value>完成于 {0}</value></data>
+  <data name="CreatedOn" xml:space="preserve"><value>创建于 {0}</value></data>
+  <data name="Delete" xml:space="preserve"><value>删除</value></data>
+  <data name="DeleteFile" xml:space="preserve"><value>删除文件</value></data>
+  <data name="DeleteFilePrompt" xml:space="preserve"><value>你确定要删除这个文件吗？
+{0}</value></data>
+  <data name="DeleteList" xml:space="preserve"><value>删除列表</value></data>
+  <data name="QuickListUnavailable" xml:space="preserve"><value>原列表已不可用。请在侧栏选择列表，再添加此任务。</value></data>
+  <data name="DeleteListPrompt" xml:space="preserve"><value>删除“{0}”后，列表中的任务会一起隐藏。30 天内从“最近删除”恢复列表即可找回这些任务。</value></data>
+  <data name="DeleteStep" xml:space="preserve"><value>删除步骤</value></data>
+  <data name="StepChanged" xml:space="preserve"><value>此步骤已在其他位置更改。请查看更新后的内容，再决定是否删除。</value></data>
+  <data name="ScheduleChanged" xml:space="preserve"><value>日期或提醒已在其他位置更改。请先查看最新设置，再决定是否修改。</value></data>
+  <data name="StepRemoved" xml:space="preserve"><value>此步骤已在其他位置删除。</value></data>
+  <data name="DeleteTask" xml:space="preserve"><value>删除任务</value></data>
+  <data name="DiscardChangesAndExit" xml:space="preserve"><value>放弃未保存的修改并退出</value></data>
+  <data name="DiscardChangesAndClose" xml:space="preserve"><value>放弃未保存的修改并关闭详情</value></data>
+  <data name="Done" xml:space="preserve"><value>完成</value></data>
+  <data name="DownloadAndSave" xml:space="preserve"><value>下载并保存</value></data>
+  <data name="DueDate" xml:space="preserve"><value>按截止日期</value></data>
+  <data name="EarlierVersions" xml:space="preserve"><value>保留的版本</value></data>
+  <data name="EarlierVersionsAvailable" xml:space="preserve"><value>有历史版本</value></data>
+  <data name="FileCountOne" xml:space="preserve"><value>{0} 个附件</value></data>
+  <data name="FileCountOther" xml:space="preserve"><value>{0} 个附件</value></data>
+  <data name="Green" xml:space="preserve"><value>松绿</value></data>
+  <data name="HideDetails" xml:space="preserve"><value>关闭详细信息视图</value></data>
+  <data name="ImportDetails" xml:space="preserve"><value>包含 {0} 个步骤、{1} 份附件。</value></data>
+  <data name="ImportFromToDoGraphJSON" xml:space="preserve"><value>导入 To Do 数据（Graph JSON）</value></data>
+  <data name="ImportBackfilled" xml:space="preserve"><value>补存 {0} 条源资料</value></data>
+  <data name="ImportSkipped" xml:space="preserve"><value>已跳过的列表和任务：{0}</value></data>
+  <data name="ImportTotals" xml:space="preserve"><value>新增 {0} 个列表、{1} 个任务，其中 {2} 个已完成。</value></data>
+  <data name="ImportWarning" xml:space="preserve"><value>• {0}（{1} 项）</value></data>
+  <data name="Importance" xml:space="preserve"><value>按重要程度</value></data>
+  <data name="Important" xml:space="preserve"><value>重要</value></data>
+  <data name="ImportantHint" xml:space="preserve"><value>尝试为一些任务加星标，
+以便在此处查看它们。</value></data>
+  <data name="ImportantTasks" xml:space="preserve"><value>重要任务</value></data>
+  <data name="Imported" xml:space="preserve"><value>已导入 {0} 个列表和 {1} 个任务。</value></data>
+  <data name="ImportedWithAttachments" xml:space="preserve"><value>已导入 {0} 个列表、{1} 个任务和 {2} 份附件。</value></data>
+  <data name="Indigo" xml:space="preserve"><value>靛蓝</value></data>
+  <data name="InvalidLocalTime" xml:space="preserve"><value>该时间在当前时区不存在，请重新选择。</value></data>
+  <data name="KeepEditing" xml:space="preserve"><value>继续编辑</value></data>
+  <data name="KeepExisting" xml:space="preserve"><value>
+
+已存在的项目不会被覆盖。</value></data>
+  <data name="LaterToday" xml:space="preserve"><value>今天稍后  {0}</value></data>
+  <data name="List" xml:space="preserve"><value>列表</value></data>
+  <data name="ListName" xml:space="preserve"><value>列表名称</value></data>
+  <data name="MarkAsCompleted" xml:space="preserve"><value>标记为已完成</value></data>
+  <data name="MarkAsImportant" xml:space="preserve"><value>标记为重要</value></data>
+  <data name="MarkAsIncomplete" xml:space="preserve"><value>标记为未完成</value></data>
+  <data name="MondayAt" xml:space="preserve"><value>下周一  {0}</value></data>
+  <data name="MoreOptions" xml:space="preserve"><value>更多选项</value></data>
+  <data name="MovedToRecentlyDeleted" xml:space="preserve"><value>已移至最近删除</value></data>
+  <data name="MyDay" xml:space="preserve"><value>我的一天</value></data>
+  <data name="MyDayCatchUp" xml:space="preserve"><value>想知道你的任务在哪里吗？</value></data>
+  <data name="MyDayCatchUpHint" xml:space="preserve"><value>建议窗格中会显示上次在“我的一天”中未完成的任何任务。</value></data>
+  <data name="MyDayHint" xml:space="preserve"><value>使用“我的一天”完成任务，
+这是一个每天都会刷新的列表。</value></data>
+  <data name="MyDayWelcome" xml:space="preserve"><value>专注于你的一天</value></data>
+  <data name="Name" xml:space="preserve"><value>按名称</value></data>
+  <data name="NewList" xml:space="preserve"><value>新建列表</value></data>
+  <data name="NewGroup" xml:space="preserve"><value>新建组</value></data>
+  <data name="NewGroupTip" xml:space="preserve"><value>创建新组</value></data>
+  <data name="GroupName" xml:space="preserve"><value>组名</value></data>
+  <data name="CreateGroup" xml:space="preserve"><value>创建组</value></data>
+  <data name="RenameGroup" xml:space="preserve"><value>重命名组</value></data>
+  <data name="AddListToGroup" xml:space="preserve"><value>在组中新建列表</value></data>
+  <data name="MoveToGroup" xml:space="preserve"><value>移动到组</value></data>
+  <data name="RemoveFromGroup" xml:space="preserve"><value>移出组</value></data>
+  <data name="Ungroup" xml:space="preserve"><value>解散组</value></data>
+  <data name="Ungrouped" xml:space="preserve"><value>已解散“{0}”，所有列表和任务均已保留。</value></data>
+  <data name="NextMonday" xml:space="preserve"><value>下周一</value></data>
+  <data name="NextStep" xml:space="preserve"><value>下一步</value></data>
+  <data name="NoRecentlyDeletedItems" xml:space="preserve"><value>最近没有删除的内容</value></data>
+  <data name="NoSearchResults" xml:space="preserve"><value>无搜索结果</value></data>
+  <data name="NoSuggestions" xml:space="preserve"><value>似乎尚无建议。此处将显示过去未完成的任务及其他任务，可利用它们快速进行日程计划。</value></data>
+  <data name="Notes" xml:space="preserve"><value>备注</value></data>
+  <data name="OK" xml:space="preserve"><value>确定</value></data>
+  <data name="OfflineRetrying" xml:space="preserve"><value>暂时离线，稍后重试</value></data>
+  <data name="OnThisDeviceOnly" xml:space="preserve"><value>任务仅保存在本机</value></data>
+  <data name="PendingOne" xml:space="preserve"><value>{0} 项修改待同步</value></data>
+  <data name="PendingOther" xml:space="preserve"><value>{0} 项修改待同步</value></data>
+  <data name="PickADate" xml:space="preserve"><value>选择日期</value></data>
+  <data name="PickADateAndTime" xml:space="preserve"><value>选择日期和时间</value></data>
+  <data name="PickADueDate" xml:space="preserve"><value>选择截止日期</value></data>
+  <data name="Planned" xml:space="preserve"><value>计划内</value></data>
+  <data name="PlannedHint" xml:space="preserve"><value>此处显示带有截止日期或提醒的任务。</value></data>
+  <data name="PlannedTasks" xml:space="preserve"><value>计划的任务</value></data>
+  <data name="Progress" xml:space="preserve"><value>还剩 {0} 个任务，已完成 {1} 个</value></data>
+  <data name="MyDayProgress" xml:space="preserve"><value>{0}（已完成&#160;{1}/{2}）</value></data>
+  <data name="RecentlyAdded" xml:space="preserve"><value>最近添加</value></data>
+  <data name="RecentlyDeleted" xml:space="preserve"><value>最近删除</value></data>
+  <data name="RemindAt" xml:space="preserve"><value>{0} {1} 提醒我</value></data>
+  <data name="RemindMe" xml:space="preserve"><value>提醒我</value></data>
+  <data name="ReminderFor" xml:space="preserve"><value>{0} 提醒</value></data>
+  <data name="ReminderLimit" xml:space="preserve"><value>仅在应用运行时提醒</value></data>
+  <data name="ReminderTitle" xml:space="preserve"><value>任务提醒“{0}”</value></data>
+  <data name="RemoveDueDate" xml:space="preserve"><value>删除截止日期</value></data>
+  <data name="RemoveFromImportant" xml:space="preserve"><value>删除重要标记</value></data>
+  <data name="RemoveFromMyDay" xml:space="preserve"><value>从“我的一天”中删除</value></data>
+  <data name="RemoveReminder" xml:space="preserve"><value>删除提醒</value></data>
+  <data name="RemoveSort" xml:space="preserve"><value>取消排序</value></data>
+  <data name="RenameAction" xml:space="preserve"><value>重命名列表，{0}</value></data>
+  <data name="RenameList" xml:space="preserve"><value>重命名列表</value></data>
+  <data name="RenameStep" xml:space="preserve"><value>重命名步骤</value></data>
+  <data name="Restore" xml:space="preserve"><value>恢复</value></data>
+  <data name="WaitingDetails" xml:space="preserve"><value>尚待同步的修改中，有 {0} 项需核对或补齐附件。请重试同步。如果缺少附件，请让存有原件的设备联网同步。</value></data>
+  <data name="RestoredName" xml:space="preserve"><value>已恢复 {0}</value></data>
+  <data name="ResultsOne" xml:space="preserve"><value>找到 {0} 个结果</value></data>
+  <data name="ResultsOther" xml:space="preserve"><value>找到 {0} 个结果</value></data>
+  <data name="Retention" xml:space="preserve"><value>删除后 30 天内可以恢复</value></data>
+  <data name="RetentionHint" xml:space="preserve"><value>删除后 30 天内可以恢复。</value></data>
+  <data name="ReverseSortOrder" xml:space="preserve"><value>反转排序方向</value></data>
+  <data name="ReviewImport" xml:space="preserve"><value>核对导入内容</value></data>
+  <data name="ReviewTheFollowingDifferences" xml:space="preserve"><value>请核对以下差异</value></data>
+  <data name="SaveAs" xml:space="preserve"><value>另存为</value></data>
+  <data name="Search" xml:space="preserve"><value>搜索</value></data>
+  <data name="SearchHint" xml:space="preserve"><value>你想查找什么内容？可在任务、步骤和笔记内搜索</value></data>
+  <data name="ServerAddress" xml:space="preserve"><value>服务器地址</value></data>
+  <data name="ServerRestored" xml:space="preserve"><value>服务器已从备份恢复，已核对本机修改。</value></data>
+  <data name="ShowSuggestions" xml:space="preserve"><value>显示建议</value></data>
+  <data name="Sort" xml:space="preserve"><value>排序</value></data>
+  <data name="SortOrder" xml:space="preserve"><value>{0}排序</value></data>
+  <data name="StepProgress" xml:space="preserve"><value>{0} 步</value></data>
+  <data name="Suggestions" xml:space="preserve"><value>建议</value></data>
+  <data name="SyncedAt" xml:space="preserve"><value>上次同步 {0}</value></data>
+  <data name="SyncDetails" xml:space="preserve"><value>查看详情</value></data>
+  <data name="SyncRetry" xml:space="preserve"><value>同步失败，将自动重试。</value></data>
+  <data name="SyncFailure" xml:space="preserve"><value>未能同步。{0}</value></data>
+  <data name="SyncNow" xml:space="preserve"><value>立即同步</value></data>
+  <data name="Syncing" xml:space="preserve"><value>正在同步…</value></data>
+  <data name="TaskList" xml:space="preserve"><value>任务列表</value></data>
+  <data name="TaskMovedToRecentlyDeleted" xml:space="preserve"><value>任务已移至最近删除</value></data>
+  <data name="TaskName" xml:space="preserve"><value>任务名称</value></data>
+  <data name="Tasks" xml:space="preserve"><value>任务</value></data>
+  <data name="TasksOne" xml:space="preserve"><value>共 {0} 个任务</value></data>
+  <data name="TasksOther" xml:space="preserve"><value>共 {0} 个任务</value></data>
+  <data name="Teal" xml:space="preserve"><value>湖蓝</value></data>
+  <data name="Today" xml:space="preserve"><value>今天</value></data>
+  <data name="Tomorrow" xml:space="preserve"><value>明天</value></data>
+  <data name="TomorrowAt" xml:space="preserve"><value>明天  {0}</value></data>
+  <data name="Undo" xml:space="preserve"><value>撤消</value></data>
+  <data name="DeletionChanged" xml:space="preserve"><value>此项目已在其他位置更改。请先查看最新状态，再决定是否重试。</value></data>
+  <data name="UnsortedHint" xml:space="preserve"><value>未包含在你所创建的任何列表中的任务会在此处显示。</value></data>
+  <data name="UnsortedTasks" xml:space="preserve"><value>未排序的任务</value></data>
+  <data name="UntitledList" xml:space="preserve"><value>无标题列表</value></data>
+  <data name="UploadOnSync" xml:space="preserve"><value>源资料会随任务一起同步。请先更新同步服务和所有客户端，再导入。</value></data>
+  <data name="UseThisVersion" xml:space="preserve"><value>放入编辑框</value></data>
+  <data name="ViewPreviousNote" xml:space="preserve"><value>查看冲突前的备注</value></data>
+  <data name="ViewPreviousTitle" xml:space="preserve"><value>查看冲突前的标题</value></data>
+  <data name="Violet" xml:space="preserve"><value>紫藤</value></data>
+  <data name="WaitingChanges" xml:space="preserve"><value>{0} 项修改待核对或补齐附件</value></data>
+  <data name="AwaitingSync" xml:space="preserve"><value>等待同步</value></data>
+  <data name="WhenDue" xml:space="preserve"><value>{0}到期</value></data>
+  <data name="Yesterday" xml:space="preserve"><value>昨天</value></data>
+  <data name="YourDataWillBeSavedOnThis" xml:space="preserve"><value>数据将保存到本机。</value></data>
+  <data name="ImportMicrosoftTodo" xml:space="preserve"><value>从 Microsoft To Do 导入</value></data>
+  <data name="GraphClientId" xml:space="preserve"><value>应用程序（客户端）ID</value></data>
+  <data name="GraphCustom" xml:space="preserve"><value>配置应用程序 ID</value></data>
+  <data name="GraphRegister" xml:space="preserve"><value>打开 Microsoft Entra 应用注册</value></data>
+  <data name="GraphSetup" xml:space="preserve"><value>在 Entra 注册支持组织和个人账号的应用。添加“移动和桌面应用程序”平台，回调地址填 http://localhost，添加 Microsoft Graph 委托权限 Tasks.Read。只需填写公开 ID。</value></data>
+  <data name="GraphReadOnly" xml:space="preserve"><value>在浏览器中登录，选择要导入的列表。Dayplify 只读取 Microsoft To Do 数据，确认后才保存副本。</value></data>
+  <data name="GraphDestination" xml:space="preserve"><value>导入到 {0}</value></data>
+  <data name="GraphSignIn" xml:space="preserve"><value>登录 Microsoft 账号</value></data>
+  <data name="GraphSignInError" xml:space="preserve"><value>Microsoft 登录失败（{0}）。请检查应用 ID、回调地址和账号权限后重试。</value></data>
+  <data name="GraphBrowser" xml:space="preserve"><value>请在浏览器中完成 Microsoft 登录。</value></data>
+  <data name="GraphWebSuccess" xml:space="preserve"><value>授权成功</value></data>
+  <data name="GraphWebContinue" xml:space="preserve"><value>请返回 Dayplify，选择要导入的 Microsoft To Do 列表。</value></data>
+  <data name="GraphWebIncomplete" xml:space="preserve"><value>授权未完成</value></data>
+  <data name="GraphWebRetry" xml:space="preserve"><value>尚未读取你的待办事项。请返回 Dayplify，重新登录 Microsoft 账号。</value></data>
+  <data name="GraphWebClose" xml:space="preserve"><value>关闭此页面</value></data>
+  <data name="GraphWebShortcut" xml:space="preserve"><value>按 Ctrl + W 关闭此标签页</value></data>
+  <data name="GraphLoadingLists" xml:space="preserve"><value>正在读取列表…</value></data>
+  <data name="GraphNoLists" xml:space="preserve"><value>此账号中没有可导入的列表。</value></data>
+  <data name="GraphChoose" xml:space="preserve"><value>选择要导入的列表</value></data>
+  <data name="GraphPreview" xml:space="preserve"><value>预览导入</value></data>
+  <data name="GraphIncludeFiles" xml:space="preserve"><value>包含附件</value></data>
+  <data name="GraphSkipFiles" xml:space="preserve"><value>跳过附件后，再次导入不会补齐已导入任务的附件。</value></data>
+  <data name="GraphMissingFiles" xml:space="preserve"><value>Microsoft 拒绝读取 {0} 个任务的附件，其中 {1} 个标记为有附件。可批量匹配本机 Microsoft To Do 已下载的文件，或为下方任务一次选齐所有附件。再次导入不会补齐缺失的附件。</value></data>
+  <data name="GraphUseCache" xml:space="preserve"><value>从本机 Microsoft To Do 批量补齐</value></data>
+  <data name="GraphAttachmentPermission" xml:space="preserve"><value>可选的在线重试需要 Tasks.ReadWrite 权限。此权限允许读写和删除任务。Dayplify 只读取缺失的附件，不会修改微软端数据。</value></data>
+  <data name="GraphRetryAttachments" xml:space="preserve"><value>授权并重试读取附件…</value></data>
+  <data name="GraphReadingAttachments" xml:space="preserve"><value>正在读取缺失的附件…</value></data>
+  <data name="GraphAttachmentRetryFailed" xml:space="preserve"><value>未能读取附件。可重试授权，或从本机补齐。原预览已保留。</value></data>
+  <data name="GraphAccountChanged" xml:space="preserve"><value>账号与原预览不一致，请用同一 Microsoft 账号重试。</value></data>
+  <data name="GraphCacheUnavailable" xml:space="preserve"><value>未能补齐附件。请在本机 Microsoft To Do 中同步并下载该任务的全部附件后重试，或另存为文件后手动补选。</value></data>
+  <data name="GraphChooseTask" xml:space="preserve"><value>需要补齐附件的任务</value></data>
+  <data name="GraphAddLocalFiles" xml:space="preserve"><value>从本机补选附件…</value></data>
+  <data name="GraphLocalLimit" xml:space="preserve"><value>单个附件不能超过 25 MiB，含附件编码的导入数据不能超过 64 MiB。</value></data>
+  <data name="GraphAcceptMissingFiles" xml:space="preserve"><value>同意导入这些任务并跳过它们的附件</value></data>
+  <data name="GraphShared" xml:space="preserve"><value>{0}（共享）</value></data>
+  <data name="GraphSelectAll" xml:space="preserve"><value>全选（已选 {0}/{1}）</value></data>
+  <data name="GraphReading" xml:space="preserve"><value>正在读取任务、步骤和附件…</value></data>
+  <data name="ImportPreparing" xml:space="preserve"><value>正在生成预览，确认导入后才会保存任务。</value></data>
+  <data name="ImportStopped" xml:space="preserve"><value>未确认导入，当前空间中的任务没有变化。</value></data>
+  <data name="GraphExport" xml:space="preserve"><value>另存为 JSON…</value></data>
+  <data name="GraphExportInfo" xml:space="preserve"><value>JSON 包含所选的 {0} 个列表、{1} 个任务和已读取的 {2} 份附件，包括本次跳过的项目。文件未加密，请妥善保管。</value></data>
+  <data name="GraphExportIncomplete" xml:space="preserve"><value>未读取的附件不会写入文件。</value></data>
+  <data name="GraphExportSaving" xml:space="preserve"><value>正在保存 JSON 文件…</value></data>
+  <data name="GraphExportSaved" xml:space="preserve"><value>JSON 已保存到 {0}。当前空间未更改。</value></data>
+  <data name="GraphExportFailed" xml:space="preserve"><value>无法保存 JSON 文件。请检查磁盘空间和写入权限，或另选位置重试。</value></data>
+  <data name="ImportInterrupted" xml:space="preserve"><value>操作意外中断，请重试。</value></data>
+  <data name="ImportFailed" xml:space="preserve"><value>导入失败。{0}</value></data>
+  <data name="ImportRefreshFailed" xml:space="preserve"><value>导入已保存，但界面刷新失败。请重新打开 Dayplify。{0}</value></data>
+  <data name="GraphProgress" xml:space="preserve"><value>已读取 {0}/{1} 个列表，共 {2} 个任务。</value></data>
+  <data name="GraphRejected" xml:space="preserve"><value>Microsoft 拒绝了读取请求。请重新登录，并确认已授权 Tasks.Read。</value></data>
+  <data name="GraphTooLarge" xml:space="preserve"><value>本次读取超过 64 MiB，请分批选择列表导入。</value></data>
+  <data name="GraphInvalid" xml:space="preserve"><value>Microsoft To Do 返回的数据不完整或格式异常。请重新读取。</value></data>
+  <data name="GraphBusy" xml:space="preserve"><value>Microsoft To Do 服务繁忙，请稍后重试。</value></data>
+  <data name="GraphUnavailable" xml:space="preserve"><value>无法读取 Microsoft To Do 数据，请检查网络后重试。</value></data>
+  <data name="GraphTimeout" xml:space="preserve"><value>登录超时，请重新登录。</value></data>
+  <data name="AccountTip" xml:space="preserve"><value>{0}&#xA;&#xA;打开帐户详细信息和应用设置</value></data>
+  <data name="ManageAccountTip" xml:space="preserve"><value>管理帐户</value></data>
+  <data name="SearchTip" xml:space="preserve"><value>搜索任务（Ctrl + F）</value></data>
+  <data name="NewListTip" xml:space="preserve"><value>新建列表（Ctrl + L）&#xA;&#xA;添加一个列表</value></data>
+  <data name="ListRenameTip" xml:space="preserve"><value>{0}（进行交互来重命名）。</value></data>
+  <data name="ListOptions" xml:space="preserve"><value>列表选项</value></data>
+  <data name="SearchMoreTip" xml:space="preserve"><value>“更多”按钮</value></data>
+  <data name="AddTaskToListTip" xml:space="preserve"><value>在“{0}”中添加任务</value></data>
+  <data name="OpenTaskTip" xml:space="preserve"><value>点击以查看任务详细信息</value></data>
+  <data name="CompleteTaskTip" xml:space="preserve"><value>完成任务&#xA;&#xA;在已完成和未完成任务间切换</value></data>
+  <data name="CompleteStepTip" xml:space="preserve"><value>完成步骤。</value></data>
+  <data name="UncompleteStepTip" xml:space="preserve"><value>将步骤标记为未完成。</value></data>
+  <data name="AddDayTip" xml:space="preserve"><value>向“我的一天”添加任务</value></data>
+  <data name="RemoveDayTip" xml:space="preserve"><value>从“我的一天”中删除任务</value></data>
+  <data name="AddSuggestionTip" xml:space="preserve"><value>添加到“我的一天”。</value></data>
+  <data name="SortedByImportance" xml:space="preserve"><value>按重要性排序</value></data>
+  <data name="SortedByDueDate" xml:space="preserve"><value>按截止日期排列</value></data>
+  <data name="SortedAlphabetically" xml:space="preserve"><value>按字母顺序排列</value></data>
+  <data name="ExpandGroupOne" xml:space="preserve"><value>展开 {0} 组任务（共 1 个）</value></data>
+  <data name="ExpandGroupOther" xml:space="preserve"><value>展开 {0} 组任务（共 {1} 个）</value></data>
+  <data name="CollapseGroupOne" xml:space="preserve"><value>折叠 {0} 组任务（共 1 个）</value></data>
+  <data name="CollapseGroupOther" xml:space="preserve"><value>折叠 {0} 组任务（共 {1} 个）</value></data>
+</root>

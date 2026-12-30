@@ -1,0 +1,227 @@
+name: Dayplify
+options:
+  createIntermediateGroups: true
+  deploymentTarget:
+    iOS: "16.0"
+    macOS: "13.0"
+  developmentLanguage: en
+  groupSortPosition: top
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "0.1.2"
+    CURRENT_PROJECT_VERSION: 3
+    DAYPLIFY_BUNDLE_ID: com.wxriw.Dayplify
+    DAYPLIFY_GROUP: group.$(DAYPLIFY_BUNDLE_ID)
+    GENERATE_INFOPLIST_FILE: YES
+    CODE_SIGN_STYLE: Automatic
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+    DEAD_CODE_STRIPPING: YES
+    OTHER_LDFLAGS: "$(inherited) -framework Security -framework SystemConfiguration -framework CoreFoundation -liconv -lz"
+    # XCFramework contains the simulator slice used on Apple Silicon.
+    "EXCLUDED_ARCHS[sdk=iphonesimulator*]": x86_64
+targetTemplates:
+  Core:
+    sources: [Sources/Shared]
+    dependencies:
+      - framework: Generated/DayplifyCore.xcframework
+        embed: false
+  Client:
+    type: application
+    productName: Dayplify
+    sources:
+      - Sources/App
+      - path: ../../LICENSE
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_NAME: Dayplify
+        PRODUCT_BUNDLE_IDENTIFIER: $(DAYPLIFY_BUNDLE_ID)
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        INFOPLIST_KEY_CFBundleDisplayName: Dayplify
+  Mobile:
+    platform: iOS
+    settings:
+      base:
+        TARGETED_DEVICE_FAMILY: "1,2"
+        CODE_SIGN_ENTITLEMENTS: Config/Mobile.entitlements
+        SUPPORTS_MACCATALYST: NO
+        SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD: NO
+  Extension:
+    type: app-extension
+    settings:
+      base:
+        APPLICATION_EXTENSION_API_ONLY: YES
+        SKIP_INSTALL: YES
+targets:
+  Dayplify-iOS:
+    templates: [Core, Client, Mobile]
+    sources: [Sources/iOS, Icons/iOS.xcassets]
+    info:
+      path: Config/iOS.plist
+      properties:
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        CFBundleDisplayName: Dayplify
+        DayplifyAppGroup: $(DAYPLIFY_GROUP)
+        CFBundleURLTypes:
+          - CFBundleURLSchemes: [dayplify]
+          - CFBundleTypeRole: Editor
+            CFBundleURLSchemes: [msauth.com.wxriw.dayplify]
+        UILaunchScreen: {}
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: true
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        "UISupportedInterfaceOrientations~ipad":
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationPortraitUpsideDown
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+    dependencies:
+      - target: DayplifyShare
+      - target: DayplifyWidget
+  Dayplify-macOS:
+    templates: [Core, Client]
+    platform: macOS
+    sources: [Sources/macOS, Icons/macOS.xcassets]
+    info:
+      path: Config/macOS.plist
+      properties:
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        CFBundleDisplayName: Dayplify
+        CFBundleURLTypes:
+          - CFBundleTypeRole: Editor
+            CFBundleURLSchemes: [msauth.com.wxriw.dayplify]
+    settings:
+      base:
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.productivity
+        ENABLE_HARDENED_RUNTIME: YES
+        COMBINE_HIDPI_IMAGES: YES
+  DayplifyShare:
+    templates: [Core, Mobile, Extension]
+    sources: [Extensions/Share]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: $(DAYPLIFY_BUNDLE_ID).share
+    info:
+      path: Config/Share.plist
+      properties:
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        CFBundleDisplayName: Dayplify
+        DayplifyAppGroup: $(DAYPLIFY_GROUP)
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.share-services
+          NSExtensionPrincipalClass: $(PRODUCT_MODULE_NAME).ShareViewController
+          NSExtensionAttributes:
+            NSExtensionActivationRule:
+              NSExtensionActivationSupportsText: true
+              NSExtensionActivationSupportsWebURLWithMaxCount: 1
+  DayplifyWidget:
+    templates: [Core, Mobile, Extension]
+    sources: [Extensions/Widget]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: $(DAYPLIFY_BUNDLE_ID).widget
+    info:
+      path: Config/Widget.plist
+      properties:
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        CFBundleDisplayName: "My Day"
+        DayplifyAppGroup: $(DAYPLIFY_GROUP)
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
+  CoreTests-iOS:
+    templates: [Core]
+    type: bundle.unit-test
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources: [Tests/Core, ../../samples/graph-todo.json]
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: $(DAYPLIFY_BUNDLE_ID).coretests
+  CoreTests-macOS:
+    templates: [Core]
+    type: bundle.unit-test
+    platform: macOS
+    deploymentTarget: "14.0"
+    sources: [Tests/Core, ../../samples/graph-todo.json]
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: $(DAYPLIFY_BUNDLE_ID).coretests
+  UITests-iOS:
+    type: bundle.ui-testing
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources: [Tests/UI]
+    dependencies:
+      - target: Dayplify-iOS
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: $(DAYPLIFY_BUNDLE_ID).uitests
+      TEST_TARGET_NAME: Dayplify-iOS
+  UITests-macOS:
+    type: bundle.ui-testing
+    platform: macOS
+    deploymentTarget: "14.0"
+    sources: [Tests/UI]
+    dependencies:
+      - target: Dayplify-macOS
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: $(DAYPLIFY_BUNDLE_ID).uitests
+      TEST_TARGET_NAME: Dayplify-macOS
+  AppTests-macOS:
+    type: bundle.unit-test
+    platform: macOS
+    deploymentTarget: "14.0"
+    sources: [Tests/macOS]
+    dependencies:
+      - target: Dayplify-macOS
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: $(DAYPLIFY_BUNDLE_ID).apptests
+      TEST_HOST: "$(BUILT_PRODUCTS_DIR)/Dayplify.app/Contents/MacOS/Dayplify"
+      BUNDLE_LOADER: "$(TEST_HOST)"
+  AppTests-iOS:
+    type: bundle.unit-test
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources: [Tests/iOS]
+    dependencies:
+      - target: Dayplify-iOS
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: $(DAYPLIFY_BUNDLE_ID).apptests
+      TEST_HOST: "$(BUILT_PRODUCTS_DIR)/Dayplify.app/Dayplify"
+      BUNDLE_LOADER: "$(TEST_HOST)"
+schemes:
+  CoreTests-macOS:
+    build:
+      targets:
+        CoreTests-macOS: [test]
+    test:
+      targets: [CoreTests-macOS]
+  CoreTests-iOS:
+    build:
+      targets:
+        CoreTests-iOS: [test]
+    test:
+      targets: [CoreTests-iOS]
+  Dayplify-iOS:
+    build:
+      targets:
+        Dayplify-iOS: all
+    test:
+      targets: [CoreTests-iOS, AppTests-iOS, UITests-iOS]
+  Dayplify-macOS:
+    build:
+      targets:
+        Dayplify-macOS: all
+    test:
+      targets: [CoreTests-macOS, AppTests-macOS]
+  Desktop-UI:
+    build:
+      targets:
+        Dayplify-macOS: all
+    test:
+      targets: [UITests-macOS]

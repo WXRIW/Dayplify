@@ -1,0 +1,49 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Check repository layout and translations
+        shell: pwsh
+        run: ./scripts/test-structure.ps1
+      - name: Check web scripts and retry behavior
+        run: |
+          for file in crates/server/web/*.js crates/server/web/*/*.js; do
+            node --check "$file"
+          done
+          node --test scripts/test-web.mjs
+      - name: Check the Rust core and server
+        run: |
+          rustup toolchain install 1.100.1 --profile minimal --component rustfmt,clippy
+          cargo +1.100.1 fmt --all -- --check
+          cargo +1.100.1 clippy --locked --workspace --all-targets -- -D warnings
+          cargo +1.100.1 test --locked --workspace
+      - uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6.1.0
+        with:
+          dotnet-version: '10.0.x'
+      - name: Test Microsoft To Do import with mock responses
+        run: dotnet run --project apps/windows/Dayplify.Graph.Tests -c Release
+
+  docker:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Test Docker deployment, backup and recovery
+        run: bash scripts/test-docker.sh

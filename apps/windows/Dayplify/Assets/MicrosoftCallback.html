@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="@language@">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; img-src data:; style-src 'nonce-@nonce@'; script-src 'nonce-@nonce@'">
+<title>@title@ · Dayplify</title>
+<link rel="icon" href="@logo@">
+<style nonce="@nonce@">
+  :root {
+    color-scheme: light dark;
+    --background:#fff; --text:#202329; --secondary:#5b6270;
+    --success:#2862dc; --notice:#ad6200;
+  }
+  @media (prefers-color-scheme:dark) {
+    :root {
+      --background:#18191c; --text:#f2f3f6; --secondary:#b4b9c2;
+      --success:#84afff; --notice:#ffc06b;
+    }
+  }
+  body {
+    margin:0; min-height:100vh; min-height:100svh;
+    display:flex; flex-direction:column;
+    background:var(--background); color:var(--text);
+    font:16px/1.6 "Segoe UI Variable","Segoe UI","Microsoft YaHei UI",sans-serif;
+  }
+  header {display:flex; align-items:center; gap:7px; padding:24px 30px; font-size:18px; font-weight:600}
+  main {
+    flex:1; display:grid; place-content:center; justify-items:center; text-align:center;
+    padding:32px 24px clamp(64px,16vh,160px);
+  }
+  svg {color:var(--success)}
+  .incomplete svg {color:var(--notice)}
+  .success .notice, .incomplete .check {display:none}
+  h1 {margin:18px 0 8px; font-size:1.875rem; line-height:1.35; font-weight:600}
+  p {margin:0; max-width:32rem; color:var(--secondary); text-wrap:balance}
+  .action {margin-top:28px; min-height:42px; display:grid; place-items:center}
+  button {
+    font:inherit; font-size:15px; font-weight:500; padding:8px 24px; min-width:132px;
+    background:#285fdc; color:#fff; border:1px solid transparent; border-radius:8px; cursor:pointer;
+  }
+  button:hover {background:#2051c7}
+  button:active {background:#1945b6}
+  button:focus-visible {outline:2px solid var(--text); outline-offset:3px}
+  #shortcut {font-size:15px}
+  @media (max-width:520px), (max-height:480px) {
+    header {padding:16px 20px}
+    h1 {font-size:1.625rem}
+    main {padding-block:24px 60px}
+  }
+</style>
+</head>
+<body class="@state@">
+<header><img src="@logo@" width="27" height="27" alt="">Dayplify</header>
+<main>
+  <svg aria-hidden="true" width="52" height="52" viewBox="0 0 52 52" fill="none"
+       stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="26" cy="26" r="22"/>
+    <path class="check" d="m16 26 7 7 14-15"/>
+    <path class="notice" d="M26 15v13m0 8v.1"/>
+  </svg>
+  <h1>@title@</h1>
+  <p>@detail@</p>
+  <div class="action">
+    <button hidden type="button">@close@</button>
+    <p id="shortcut" role="status">@shortcut@</p>
+  </div>
+</main>
+<script nonce="@nonce@">
+  const closeButton = document.querySelector('button');
+  const shortcut = document.getElementById('shortcut');
+  shortcut.hidden = true;
+  closeButton.hidden = false;
+  closeButton.addEventListener('click', () => {
+    window.close();
+    // A tab opened by the system browser may not be script-closable.
+    closeButton.hidden = true;
+    shortcut.hidden = false;
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,4 @@
+module DayplifyCore {
+    header "DayplifyCore.h"
+    export *
+}

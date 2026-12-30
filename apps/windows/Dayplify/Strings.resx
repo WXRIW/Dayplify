@@ -1,0 +1,317 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <data name="AccountLoadError" xml:space="preserve"><value>Couldn’t open your account. Using the local workspace. {0}</value></data>
+  <data name="AddAccount" xml:space="preserve"><value>Add an account</value></data>
+  <data name="LabelWithDetail" xml:space="preserve"><value>{0} ({1})</value></data>
+  <data name="Settings" xml:space="preserve"><value>Settings</value></data>
+  <data name="AppVersion" xml:space="preserve"><value>Version {0}</value></data>
+  <data name="CopyVersion" xml:space="preserve"><value>Copy version info</value></data>
+  <data name="VersionCopied" xml:space="preserve"><value>Version info copied</value></data>
+  <data name="CopyVersionFailed" xml:space="preserve"><value>Couldn’t copy version info. Try again.</value></data>
+  <data name="Preferences" xml:space="preserve"><value>Preferences</value></data>
+  <data name="AppTheme" xml:space="preserve"><value>App theme</value></data>
+  <data name="ThemeDefault" xml:space="preserve"><value>System</value></data>
+  <data name="ThemeLight" xml:space="preserve"><value>Light</value></data>
+  <data name="ThemeDark" xml:space="preserve"><value>Dark</value></data>
+  <data name="ListColorHint" xml:space="preserve"><value>The background applies only to this list on this PC.</value></data>
+  <data name="AppReminders" xml:space="preserve"><value>In-app reminders</value></data>
+  <data name="On" xml:space="preserve"><value>On</value></data>
+  <data name="Off" xml:space="preserve"><value>Off</value></data>
+  <data name="ImportData" xml:space="preserve"><value>Import from To Do</value></data>
+  <data name="ImportSources" xml:space="preserve"><value>Microsoft account or JSON file</value></data>
+  <data name="OnlineImportHint" xml:space="preserve"><value>Choose lists from Microsoft To Do and preview the tasks.</value></data>
+  <data name="ImportHint" xml:space="preserve"><value>Preview a Graph JSON file before importing.</value></data>
+  <data name="PreferencesFallback" xml:space="preserve"><value>Couldn’t read your preferences. Using the defaults.</value></data>
+  <data name="LocalOnly" xml:space="preserve"><value>Stored on this PC</value></data>
+  <data name="SignOutPrompt" xml:space="preserve"><value>Sign out of {0}?</value></data>
+  <data name="CurrentWorkspace" xml:space="preserve"><value>Current workspace</value></data>
+  <data name="ConfirmPassword" xml:space="preserve"><value>Confirm password</value></data>
+  <data name="InvalidProfile" xml:space="preserve"><value>Sign in again to open this workspace.</value></data>
+  <data name="LocalWorkspace" xml:space="preserve"><value>Local workspace</value></data>
+  <data name="Password" xml:space="preserve"><value>Password</value></data>
+  <data name="PasswordMismatch" xml:space="preserve"><value>The passwords don’t match.</value></data>
+  <data name="Register" xml:space="preserve"><value>Register</value></data>
+  <data name="RegistrationHint" xml:space="preserve"><value>Use 3–32 letters (A–Z), digits, dots, underscores or hyphens for your username. Choose a password of 8–128 characters. Registration must be enabled on the server.</value></data>
+  <data name="RevokeFailed" xml:space="preserve"><value>The saved session was removed from this PC. Couldn’t revoke the session on the server.</value></data>
+  <data name="SignIn" xml:space="preserve"><value>Sign in</value></data>
+  <data name="SignInAgain" xml:space="preserve"><value>Sign in again</value></data>
+  <data name="SignInOrRegister" xml:space="preserve"><value>Sign in or register</value></data>
+  <data name="SignInHint" xml:space="preserve"><value>Sign in to sync across devices. Local tasks stay on this PC in a separate workspace. Use HTTPS for remote servers.</value></data>
+  <data name="SignOut" xml:space="preserve"><value>Sign out</value></data>
+  <data name="SignOutHint" xml:space="preserve"><value>Pending changes: {0}. Signing out removes the saved login from this PC. Local files and changes remain available when you sign back in.</value></data>
+  <data name="SwitchHint" xml:space="preserve"><value>Each workspace keeps its own tasks and attachments. Switching leaves other accounts signed in.</value></data>
+  <data name="SwitchWorkspace" xml:space="preserve"><value>Switch</value></data>
+  <data name="SyncSettings" xml:space="preserve"><value>Accounts and sync</value></data>
+  <data name="SignInSecurity" xml:space="preserve"><value>Sign-in history and security</value></data>
+  <data name="SignInSecurityHint" xml:space="preserve"><value>Sign in again with your sync account in a browser to review sign-ins, manage sessions or change your password.</value></data>
+  <data name="SignInSecurityError" xml:space="preserve"><value>Could not open the security page. Check your server address and default browser.</value></data>
+  <data name="Username" xml:space="preserve"><value>Username</value></data>
+  <data name="WaitForAction" xml:space="preserve"><value>Please wait for the current operation to finish before switching accounts.</value></data>
+  <data name="Workspace" xml:space="preserve"><value>Switch workspace</value></data>
+  <data name="AddANote" xml:space="preserve"><value>Add a note</value></data>
+  <data name="AddATask" xml:space="preserve"><value>Add a task</value></data>
+  <data name="AddATaskDueToday" xml:space="preserve"><value>Add a task due today</value></data>
+  <data name="AddDueDate" xml:space="preserve"><value>Add due date</value></data>
+  <data name="AddFile" xml:space="preserve"><value>Add file</value></data>
+  <data name="AllFiles" xml:space="preserve"><value>All files</value></data>
+  <data name="PictureFiles" xml:space="preserve"><value>Pictures</value></data>
+  <data name="DocumentFiles" xml:space="preserve"><value>Documents</value></data>
+  <data name="AttachmentFailure" xml:space="preserve"><value>{0} — {1}</value></data>
+  <data name="AttachmentFailures" xml:space="preserve"><value>Couldn’t add {0} of {1} files. {2}</value></data>
+  <data name="AddStep" xml:space="preserve"><value>Add step</value></data>
+  <data name="AddToMyDay" xml:space="preserve"><value>Add to My Day</value></data>
+  <data name="AddedToMyDay" xml:space="preserve"><value>Added to My Day</value></data>
+  <data name="All" xml:space="preserve"><value>All</value></data>
+  <data name="AllTasks" xml:space="preserve"><value>All tasks</value></data>
+  <data name="AllTasksHint" xml:space="preserve"><value>All your incomplete tasks show up here.</value></data>
+  <data name="Attachment" xml:space="preserve"><value>Attachment</value></data>
+  <data name="AttachmentImage" xml:space="preserve"><value>Image</value></data>
+  <data name="AttachmentRemoved" xml:space="preserve"><value>This attachment was deleted elsewhere.</value></data>
+  <data name="AttachmentSaved" xml:space="preserve"><value>Attachment saved</value></data>
+  <data name="BackgroundColor" xml:space="preserve"><value>Background color</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Cancel</value></data>
+  <data name="ColorFallback" xml:space="preserve"><value>Couldn’t load your background settings. Using the default color.</value></data>
+  <data name="CompleteTask" xml:space="preserve"><value>Complete task</value></data>
+  <data name="Completed" xml:space="preserve"><value>Completed</value></data>
+  <data name="CompletedCount" xml:space="preserve"><value>Completed  {0}</value></data>
+  <data name="CompletedHint" xml:space="preserve"><value>All your completed tasks show up here.</value></data>
+  <data name="CompletedTasks" xml:space="preserve"><value>Completed tasks</value></data>
+  <data name="ConfirmImport" xml:space="preserve"><value>Confirm import</value></data>
+  <data name="LocalAttachmentUnavailable" xml:space="preserve"><value>The local attachment is missing or damaged. Restore the original file and try again.</value></data>
+  <data name="ContainingList" xml:space="preserve"><value>List</value></data>
+  <data name="CoreUnavailable" xml:space="preserve"><value>Could not reach the local core.</value></data>
+  <data name="CouldntSaveYourChanges" xml:space="preserve"><value>Couldn’t save your changes</value></data>
+  <data name="CompletedOn" xml:space="preserve"><value>Completed on {0}</value></data>
+  <data name="CreatedOn" xml:space="preserve"><value>Created on {0}</value></data>
+  <data name="Delete" xml:space="preserve"><value>Delete</value></data>
+  <data name="DeleteFile" xml:space="preserve"><value>Delete file</value></data>
+  <data name="DeleteFilePrompt" xml:space="preserve"><value>Are you sure you want to delete this file?
+{0}</value></data>
+  <data name="DeleteList" xml:space="preserve"><value>Delete list</value></data>
+  <data name="QuickListUnavailable" xml:space="preserve"><value>The original list is no longer available. Choose a list in the sidebar to add this task.</value></data>
+  <data name="DeleteListPrompt" xml:space="preserve"><value>Deleting “{0}” will hide its tasks. Restore the list from Recently Deleted within 30 days to get them back.</value></data>
+  <data name="DeleteStep" xml:space="preserve"><value>Delete step</value></data>
+  <data name="StepChanged" xml:space="preserve"><value>This step changed elsewhere. Review the updated step before deleting it.</value></data>
+  <data name="ScheduleChanged" xml:space="preserve"><value>The date or reminder changed elsewhere. Review the new value before changing it.</value></data>
+  <data name="StepRemoved" xml:space="preserve"><value>This step was deleted elsewhere.</value></data>
+  <data name="DeleteTask" xml:space="preserve"><value>Delete task</value></data>
+  <data name="DiscardChangesAndExit" xml:space="preserve"><value>Discard changes and exit</value></data>
+  <data name="DiscardChangesAndClose" xml:space="preserve"><value>Discard changes and close details</value></data>
+  <data name="Done" xml:space="preserve"><value>Done</value></data>
+  <data name="DownloadAndSave" xml:space="preserve"><value>Download and save</value></data>
+  <data name="DueDate" xml:space="preserve"><value>Due date</value></data>
+  <data name="EarlierVersions" xml:space="preserve"><value>Earlier versions</value></data>
+  <data name="EarlierVersionsAvailable" xml:space="preserve"><value>Earlier versions available</value></data>
+  <data name="FileCountOne" xml:space="preserve"><value>{0} attachment</value></data>
+  <data name="FileCountOther" xml:space="preserve"><value>{0} attachments</value></data>
+  <data name="Green" xml:space="preserve"><value>Green</value></data>
+  <data name="HideDetails" xml:space="preserve"><value>Dismiss detail view</value></data>
+  <data name="ImportDetails" xml:space="preserve"><value>Steps: {0}&#xA;Attachments: {1}</value></data>
+  <data name="ImportFromToDoGraphJSON" xml:space="preserve"><value>Import from To Do (Graph JSON)</value></data>
+  <data name="ImportBackfilled" xml:space="preserve"><value>Source records added: {0}</value></data>
+  <data name="ImportSkipped" xml:space="preserve"><value>Lists and tasks skipped: {0}</value></data>
+  <data name="ImportTotals" xml:space="preserve"><value>New lists: {0}&#xA;New tasks: {1} ({2} completed)</value></data>
+  <data name="ImportWarning" xml:space="preserve"><value>• {0} ({1})</value></data>
+  <data name="Importance" xml:space="preserve"><value>Importance</value></data>
+  <data name="Important" xml:space="preserve"><value>Important</value></data>
+  <data name="ImportantHint" xml:space="preserve"><value>Try starring some tasks to see them here.</value></data>
+  <data name="ImportantTasks" xml:space="preserve"><value>Important tasks</value></data>
+  <data name="Imported" xml:space="preserve"><value>Lists imported: {0}&#xA;Tasks imported: {1}</value></data>
+  <data name="ImportedWithAttachments" xml:space="preserve"><value>Lists imported: {0}&#xA;Tasks imported: {1}&#xA;Attachments imported: {2}</value></data>
+  <data name="Indigo" xml:space="preserve"><value>Indigo</value></data>
+  <data name="InvalidLocalTime" xml:space="preserve"><value>This time doesn’t exist in your time zone. Choose another time.</value></data>
+  <data name="KeepEditing" xml:space="preserve"><value>Keep editing</value></data>
+  <data name="KeepExisting" xml:space="preserve"><value>
+
+Existing items won’t be overwritten.</value></data>
+  <data name="LaterToday" xml:space="preserve"><value>Later today  {0}</value></data>
+  <data name="List" xml:space="preserve"><value>List</value></data>
+  <data name="ListName" xml:space="preserve"><value>List name</value></data>
+  <data name="MarkAsCompleted" xml:space="preserve"><value>Mark as completed</value></data>
+  <data name="MarkAsImportant" xml:space="preserve"><value>Mark as important</value></data>
+  <data name="MarkAsIncomplete" xml:space="preserve"><value>Mark as incomplete</value></data>
+  <data name="MondayAt" xml:space="preserve"><value>Next Monday  {0}</value></data>
+  <data name="MoreOptions" xml:space="preserve"><value>More options</value></data>
+  <data name="MovedToRecentlyDeleted" xml:space="preserve"><value>Moved to Recently Deleted</value></data>
+  <data name="MyDay" xml:space="preserve"><value>My Day</value></data>
+  <data name="MyDayCatchUp" xml:space="preserve"><value>Wondering where your tasks are?</value></data>
+  <data name="MyDayCatchUpHint" xml:space="preserve"><value>Any tasks you didn’t complete in My Day last time show up in the suggestions pane.</value></data>
+  <data name="MyDayHint" xml:space="preserve"><value>Get things done with My Day, a list that refreshes every day.</value></data>
+  <data name="MyDayWelcome" xml:space="preserve"><value>Focus on your day</value></data>
+  <data name="Name" xml:space="preserve"><value>Name</value></data>
+  <data name="NewList" xml:space="preserve"><value>New list</value></data>
+  <data name="NewGroup" xml:space="preserve"><value>New group</value></data>
+  <data name="NewGroupTip" xml:space="preserve"><value>Create a new group</value></data>
+  <data name="GroupName" xml:space="preserve"><value>Group name</value></data>
+  <data name="CreateGroup" xml:space="preserve"><value>Create group</value></data>
+  <data name="RenameGroup" xml:space="preserve"><value>Rename group</value></data>
+  <data name="AddListToGroup" xml:space="preserve"><value>New list in group</value></data>
+  <data name="MoveToGroup" xml:space="preserve"><value>Move to group</value></data>
+  <data name="RemoveFromGroup" xml:space="preserve"><value>Remove from group</value></data>
+  <data name="Ungroup" xml:space="preserve"><value>Ungroup lists</value></data>
+  <data name="Ungrouped" xml:space="preserve"><value>Ungrouped “{0}”. All lists and tasks were kept.</value></data>
+  <data name="NextMonday" xml:space="preserve"><value>Next Monday</value></data>
+  <data name="NextStep" xml:space="preserve"><value>Next step</value></data>
+  <data name="NoRecentlyDeletedItems" xml:space="preserve"><value>No recently deleted items</value></data>
+  <data name="NoSearchResults" xml:space="preserve"><value>No search results</value></data>
+  <data name="NoSuggestions" xml:space="preserve"><value>Looks like there are no suggestions yet. Incomplete tasks from the past, and more, show up here so you can quickly plan your day.</value></data>
+  <data name="Notes" xml:space="preserve"><value>Notes</value></data>
+  <data name="OK" xml:space="preserve"><value>OK</value></data>
+  <data name="OfflineRetrying" xml:space="preserve"><value>Offline, retrying soon</value></data>
+  <data name="OnThisDeviceOnly" xml:space="preserve"><value>Tasks stay on this PC</value></data>
+  <data name="PendingOne" xml:space="preserve"><value>{0} change to sync</value></data>
+  <data name="PendingOther" xml:space="preserve"><value>{0} changes to sync</value></data>
+  <data name="PickADate" xml:space="preserve"><value>Pick a date</value></data>
+  <data name="PickADateAndTime" xml:space="preserve"><value>Pick a date and time</value></data>
+  <data name="PickADueDate" xml:space="preserve"><value>Pick a due date</value></data>
+  <data name="Planned" xml:space="preserve"><value>Planned</value></data>
+  <data name="PlannedHint" xml:space="preserve"><value>Tasks with due dates or reminders show up here.</value></data>
+  <data name="PlannedTasks" xml:space="preserve"><value>Planned tasks</value></data>
+  <data name="Progress" xml:space="preserve"><value>{0} remaining, {1} completed</value></data>
+  <data name="MyDayProgress" xml:space="preserve"><value>{0} ({1}/{2}&#160;completed)</value></data>
+  <data name="RecentlyAdded" xml:space="preserve"><value>Recently added</value></data>
+  <data name="RecentlyDeleted" xml:space="preserve"><value>Recently Deleted</value></data>
+  <data name="RemindAt" xml:space="preserve"><value>Remind me {0} at {1}</value></data>
+  <data name="RemindMe" xml:space="preserve"><value>Remind me</value></data>
+  <data name="ReminderFor" xml:space="preserve"><value>Reminder: {0}</value></data>
+  <data name="ReminderLimit" xml:space="preserve"><value>Reminders work while the app is running</value></data>
+  <data name="ReminderTitle" xml:space="preserve"><value>Reminder for “{0}”</value></data>
+  <data name="RemoveDueDate" xml:space="preserve"><value>Remove due date</value></data>
+  <data name="RemoveFromImportant" xml:space="preserve"><value>Remove from Important</value></data>
+  <data name="RemoveFromMyDay" xml:space="preserve"><value>Remove from My Day</value></data>
+  <data name="RemoveReminder" xml:space="preserve"><value>Remove reminder</value></data>
+  <data name="RemoveSort" xml:space="preserve"><value>Remove sort</value></data>
+  <data name="RenameAction" xml:space="preserve"><value>Rename list, {0}</value></data>
+  <data name="RenameList" xml:space="preserve"><value>Rename list</value></data>
+  <data name="RenameStep" xml:space="preserve"><value>Rename step</value></data>
+  <data name="Restore" xml:space="preserve"><value>Restore</value></data>
+  <data name="WaitingDetails" xml:space="preserve"><value>Changes awaiting verification or missing files: {0}. Try syncing again. If attachments are missing, sync from the devices with the original files.</value></data>
+  <data name="RestoredName" xml:space="preserve"><value>Restored “{0}”</value></data>
+  <data name="ResultsOne" xml:space="preserve"><value>{0} result</value></data>
+  <data name="ResultsOther" xml:space="preserve"><value>{0} results</value></data>
+  <data name="Retention" xml:space="preserve"><value>Recover items for up to 30 days</value></data>
+  <data name="RetentionHint" xml:space="preserve"><value>You can restore items for up to 30 days.</value></data>
+  <data name="ReverseSortOrder" xml:space="preserve"><value>Reverse sort order</value></data>
+  <data name="ReviewImport" xml:space="preserve"><value>Review import</value></data>
+  <data name="ReviewTheFollowingDifferences" xml:space="preserve"><value>Review the following differences</value></data>
+  <data name="SaveAs" xml:space="preserve"><value>Save as</value></data>
+  <data name="Search" xml:space="preserve"><value>Search</value></data>
+  <data name="SearchHint" xml:space="preserve"><value>What would you like to find? You can search within tasks, steps, and notes.</value></data>
+  <data name="ServerAddress" xml:space="preserve"><value>Server address</value></data>
+  <data name="ServerRestored" xml:space="preserve"><value>Server restored from backup. Local changes have been checked.</value></data>
+  <data name="ShowSuggestions" xml:space="preserve"><value>Show suggestions</value></data>
+  <data name="Sort" xml:space="preserve"><value>Sort</value></data>
+  <data name="SortOrder" xml:space="preserve"><value>Sorted by {0}</value></data>
+  <data name="StepProgress" xml:space="preserve"><value>Steps: {0}</value></data>
+  <data name="Suggestions" xml:space="preserve"><value>Suggestions</value></data>
+  <data name="SyncedAt" xml:space="preserve"><value>Synced at {0}</value></data>
+  <data name="SyncDetails" xml:space="preserve"><value>View details</value></data>
+  <data name="SyncRetry" xml:space="preserve"><value>Sync failed. Retrying soon.</value></data>
+  <data name="SyncFailure" xml:space="preserve"><value>Couldn’t sync. {0}</value></data>
+  <data name="SyncNow" xml:space="preserve"><value>Sync now</value></data>
+  <data name="Syncing" xml:space="preserve"><value>Syncing…</value></data>
+  <data name="TaskList" xml:space="preserve"><value>Task list</value></data>
+  <data name="TaskMovedToRecentlyDeleted" xml:space="preserve"><value>Task moved to Recently Deleted</value></data>
+  <data name="TaskName" xml:space="preserve"><value>Task name</value></data>
+  <data name="Tasks" xml:space="preserve"><value>Tasks</value></data>
+  <data name="TasksOne" xml:space="preserve"><value>{0} task</value></data>
+  <data name="TasksOther" xml:space="preserve"><value>{0} tasks</value></data>
+  <data name="Teal" xml:space="preserve"><value>Teal</value></data>
+  <data name="Today" xml:space="preserve"><value>Today</value></data>
+  <data name="Tomorrow" xml:space="preserve"><value>Tomorrow</value></data>
+  <data name="TomorrowAt" xml:space="preserve"><value>Tomorrow  {0}</value></data>
+  <data name="Undo" xml:space="preserve"><value>Undo</value></data>
+  <data name="DeletionChanged" xml:space="preserve"><value>This item changed elsewhere. Review its current status before trying again.</value></data>
+  <data name="UnsortedHint" xml:space="preserve"><value>Tasks show up here if they aren’t part of any lists you’ve created.</value></data>
+  <data name="UnsortedTasks" xml:space="preserve"><value>Unsorted tasks</value></data>
+  <data name="UntitledList" xml:space="preserve"><value>Untitled list</value></data>
+  <data name="UploadOnSync" xml:space="preserve"><value>Source metadata will sync with your tasks. Update the server and all clients before importing.</value></data>
+  <data name="UseThisVersion" xml:space="preserve"><value>Use this version</value></data>
+  <data name="ViewPreviousNote" xml:space="preserve"><value>View previous note</value></data>
+  <data name="ViewPreviousTitle" xml:space="preserve"><value>View previous title</value></data>
+  <data name="Violet" xml:space="preserve"><value>Violet</value></data>
+  <data name="WaitingChanges" xml:space="preserve"><value>Awaiting verification or missing files: {0}</value></data>
+  <data name="AwaitingSync" xml:space="preserve"><value>Waiting to sync</value></data>
+  <data name="WhenDue" xml:space="preserve"><value>Due {0}</value></data>
+  <data name="Yesterday" xml:space="preserve"><value>Yesterday</value></data>
+  <data name="YourDataWillBeSavedOnThis" xml:space="preserve"><value>Your data will be saved on this device.</value></data>
+  <data name="ImportMicrosoftTodo" xml:space="preserve"><value>Import from Microsoft To Do</value></data>
+  <data name="GraphClientId" xml:space="preserve"><value>Application (client) ID</value></data>
+  <data name="GraphCustom" xml:space="preserve"><value>Configure application ID</value></data>
+  <data name="GraphRegister" xml:space="preserve"><value>Open Microsoft Entra app registrations</value></data>
+  <data name="GraphSetup" xml:space="preserve"><value>Register an app for organizational and personal accounts. Set the mobile and desktop redirect URI to http://localhost and add the delegated Microsoft Graph permission Tasks.Read. Enter only the public ID.</value></data>
+  <data name="GraphReadOnly" xml:space="preserve"><value>Sign in through your browser and choose lists to import. Dayplify requests read access first and won’t change your Microsoft To Do data.</value></data>
+  <data name="GraphDestination" xml:space="preserve"><value>Import into {0}</value></data>
+  <data name="GraphSignIn" xml:space="preserve"><value>Sign in with Microsoft</value></data>
+  <data name="GraphSignInError" xml:space="preserve"><value>Microsoft sign-in failed ({0}). Check your app ID, redirect URI and account permissions, then try again.</value></data>
+  <data name="GraphBrowser" xml:space="preserve"><value>Finish signing in to Microsoft in your browser.</value></data>
+  <data name="GraphWebSuccess" xml:space="preserve"><value>Access granted</value></data>
+  <data name="GraphWebContinue" xml:space="preserve"><value>Return to Dayplify to choose which Microsoft To Do lists to import.</value></data>
+  <data name="GraphWebIncomplete" xml:space="preserve"><value>Sign-in incomplete</value></data>
+  <data name="GraphWebRetry" xml:space="preserve"><value>No tasks were read. Return to Dayplify and sign in with Microsoft again.</value></data>
+  <data name="GraphWebClose" xml:space="preserve"><value>Close this page</value></data>
+  <data name="GraphWebShortcut" xml:space="preserve"><value>Press Ctrl + W to close this tab</value></data>
+  <data name="GraphLoadingLists" xml:space="preserve"><value>Reading lists…</value></data>
+  <data name="GraphNoLists" xml:space="preserve"><value>There are no lists to import from this account.</value></data>
+  <data name="GraphChoose" xml:space="preserve"><value>Choose lists to import</value></data>
+  <data name="GraphPreview" xml:space="preserve"><value>Preview import</value></data>
+  <data name="GraphIncludeFiles" xml:space="preserve"><value>Include attachments</value></data>
+  <data name="GraphSkipFiles" xml:space="preserve"><value>Importing these tasks again won’t add attachments you skip now.</value></data>
+  <data name="GraphMissingFiles" xml:space="preserve"><value>Microsoft denied attachment access for {0} tasks. Of these, {1} are marked as having files. Match files downloaded by Microsoft To Do on this PC or select all files for the task below. Importing again won’t add missing attachments.</value></data>
+  <data name="GraphUseCache" xml:space="preserve"><value>Match downloaded files from Microsoft To Do</value></data>
+  <data name="GraphAttachmentPermission" xml:space="preserve"><value>Optional online retry requires Tasks.ReadWrite. This permission allows editing and deleting tasks. Dayplify only reads missing attachments and won’t change your Microsoft data.</value></data>
+  <data name="GraphRetryAttachments" xml:space="preserve"><value>Authorize and retry attachments…</value></data>
+  <data name="GraphReadingAttachments" xml:space="preserve"><value>Reading missing attachments…</value></data>
+  <data name="GraphAttachmentRetryFailed" xml:space="preserve"><value>Couldn’t read attachments. Retry authorization or add files from this PC. Your preview is unchanged.</value></data>
+  <data name="GraphAccountChanged" xml:space="preserve"><value>That account doesn’t match the preview. Retry with the original Microsoft account.</value></data>
+  <data name="GraphCacheUnavailable" xml:space="preserve"><value>Couldn’t add files. Sync Microsoft To Do on this PC, download all files for the task and try again, or save copies and select them manually.</value></data>
+  <data name="GraphChooseTask" xml:space="preserve"><value>Task to add files to</value></data>
+  <data name="GraphAddLocalFiles" xml:space="preserve"><value>Add files from this PC…</value></data>
+  <data name="GraphLocalLimit" xml:space="preserve"><value>Each file must be 25 MiB or smaller. The import including encoded files must fit within 64 MiB.</value></data>
+  <data name="GraphAcceptMissingFiles" xml:space="preserve"><value>Import the affected tasks without their attachments</value></data>
+  <data name="GraphShared" xml:space="preserve"><value>{0} (shared)</value></data>
+  <data name="GraphSelectAll" xml:space="preserve"><value>Select all ({0} of {1} selected)</value></data>
+  <data name="GraphReading" xml:space="preserve"><value>Reading tasks, steps and attachments…</value></data>
+  <data name="ImportPreparing" xml:space="preserve"><value>Preparing the preview. No tasks have been saved yet.</value></data>
+  <data name="ImportStopped" xml:space="preserve"><value>Import canceled. Tasks in this workspace are unchanged.</value></data>
+  <data name="GraphExport" xml:space="preserve"><value>Save as JSON…</value></data>
+  <data name="GraphExportInfo" xml:space="preserve"><value>Save all {0} selected lists, {1} tasks and {2} retrieved attachments, including previously imported items. Keep the unencrypted JSON file private.</value></data>
+  <data name="GraphExportIncomplete" xml:space="preserve"><value>Attachments that weren’t retrieved won’t be in the file.</value></data>
+  <data name="GraphExportSaving" xml:space="preserve"><value>Saving JSON file…</value></data>
+  <data name="GraphExportSaved" xml:space="preserve"><value>Saved JSON to {0}. Your workspace is unchanged.</value></data>
+  <data name="GraphExportFailed" xml:space="preserve"><value>Couldn’t save the JSON file. Check free space and write permissions or try another location.</value></data>
+  <data name="ImportInterrupted" xml:space="preserve"><value>The operation was interrupted. Try again.</value></data>
+  <data name="ImportFailed" xml:space="preserve"><value>Import failed. {0}</value></data>
+  <data name="ImportRefreshFailed" xml:space="preserve"><value>The import was saved, but the view couldn’t refresh. Reopen Dayplify. {0}</value></data>
+  <data name="GraphProgress" xml:space="preserve"><value>Lists read: {0}/{1}&#xA;Tasks read: {2}</value></data>
+  <data name="GraphRejected" xml:space="preserve"><value>Microsoft denied read access. Sign in again and check that Tasks.Read is allowed.</value></data>
+  <data name="GraphTooLarge" xml:space="preserve"><value>The download exceeds 64 MiB. Import fewer lists at a time.</value></data>
+  <data name="GraphInvalid" xml:space="preserve"><value>Microsoft To Do returned incomplete or invalid data. Try reading it again.</value></data>
+  <data name="GraphBusy" xml:space="preserve"><value>Microsoft To Do is busy. Try again later.</value></data>
+  <data name="GraphUnavailable" xml:space="preserve"><value>Couldn’t read Microsoft To Do data. Check your connection and try again.</value></data>
+  <data name="GraphTimeout" xml:space="preserve"><value>Sign-in timed out. Sign in again.</value></data>
+  <data name="AccountTip" xml:space="preserve"><value>{0}&#xA;&#xA;Opens your account details and app settings</value></data>
+  <data name="ManageAccountTip" xml:space="preserve"><value>Manage account</value></data>
+  <data name="SearchTip" xml:space="preserve"><value>Search your tasks (Ctrl + F)</value></data>
+  <data name="NewListTip" xml:space="preserve"><value>New list (Ctrl + L)&#xA;&#xA;Add a list</value></data>
+  <data name="ListRenameTip" xml:space="preserve"><value>{0} (interact to rename).</value></data>
+  <data name="ListOptions" xml:space="preserve"><value>List options</value></data>
+  <data name="SearchMoreTip" xml:space="preserve"><value>More button</value></data>
+  <data name="AddTaskToListTip" xml:space="preserve"><value>Add a task in “{0}”</value></data>
+  <data name="OpenTaskTip" xml:space="preserve"><value>Tap to view the task’s details</value></data>
+  <data name="CompleteTaskTip" xml:space="preserve"><value>Complete task&#xA;&#xA;Toggles the task between complete and incomplete</value></data>
+  <data name="CompleteStepTip" xml:space="preserve"><value>Complete step.</value></data>
+  <data name="UncompleteStepTip" xml:space="preserve"><value>Mark step as not completed.</value></data>
+  <data name="AddDayTip" xml:space="preserve"><value>Add task to My Day</value></data>
+  <data name="RemoveDayTip" xml:space="preserve"><value>Remove task from My Day</value></data>
+  <data name="AddSuggestionTip" xml:space="preserve"><value>Add to My Day.</value></data>
+  <data name="SortedByImportance" xml:space="preserve"><value>Sorted by importance</value></data>
+  <data name="SortedByDueDate" xml:space="preserve"><value>Sorted by due date</value></data>
+  <data name="SortedAlphabetically" xml:space="preserve"><value>Sorted alphabetically</value></data>
+  <data name="ExpandGroupOne" xml:space="preserve"><value>Expand {0} set of 1 task</value></data>
+  <data name="ExpandGroupOther" xml:space="preserve"><value>Expand {0} set of {1} tasks</value></data>
+  <data name="CollapseGroupOne" xml:space="preserve"><value>Collapse {0} set of 1 task</value></data>
+  <data name="CollapseGroupOther" xml:space="preserve"><value>Collapse {0} set of {1} tasks</value></data>
+</root>

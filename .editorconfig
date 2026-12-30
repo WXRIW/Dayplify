@@ -1,0 +1,16 @@
+root = true
+
+[*.{rs,kt,kts,swift,sh,py}]
+end_of_line = lf
+indent_style = space
+indent_size = 4
+
+[*.{csproj,yml}]
+indent_style = space
+indent_size = 2
+
+[*.cs]
+indent_style = space
+indent_size = 4
+csharp_preserve_single_line_blocks = false
+csharp_preserve_single_line_statements = false

@@ -1,0 +1,8 @@
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="add" android:icon="@drawable/ic_plus" android:shortcutShortLabel="@string/add_task">
+        <intent android:action="com.wxriw.dayplify.ADD" android:targetPackage="@string/shortcut_package" android:targetClass="com.wxriw.dayplify.MainActivity"/>
+    </shortcut>
+    <shortcut android:shortcutId="search" android:icon="@drawable/ic_search" android:shortcutShortLabel="@string/search">
+        <intent android:action="com.wxriw.dayplify.SEARCH" android:targetPackage="@string/shortcut_package" android:targetClass="com.wxriw.dayplify.MainActivity"/>
+    </shortcut>
+</shortcuts>

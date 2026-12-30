@@ -1,0 +1,63 @@
+{
+  "value": [
+    {
+      "id": "sample-travel",
+      "displayName": "Travel expenses",
+      "isShared": false,
+      "tasks": [
+        {
+          "id": "demo-001",
+          "title": "Submit expense report",
+          "status": "notStarted",
+          "importance": "high",
+          "createdDateTime": "2026-10-29T01:00:00Z",
+          "dueDateTime": {
+            "dateTime": "2027-03-01T00:00:00.0000000",
+            "timeZone": "UTC"
+          },
+          "isReminderOn": true,
+          "reminderDateTime": {
+            "dateTime": "2027-03-01T01:30:00.0000000",
+            "timeZone": "UTC"
+          },
+          "body": {
+            "contentType": "text",
+            "content": "Include the invoice and itinerary."
+          },
+          "checklistItems": [
+            {
+              "id": "item-001",
+              "displayName": "Download the invoice",
+              "isChecked": true
+            },
+            {
+              "id": "item-002",
+              "displayName": "Fill in the itinerary",
+              "isChecked": false
+            }
+          ],
+          "hasAttachments": true,
+          "attachments": [
+            {
+              "id": "file-001",
+              "name": "invoice.txt",
+              "contentBytes": "SW52b2ljZQ==",
+              "size": 7
+            }
+          ]
+        },
+        {
+          "id": "demo-002",
+          "title": "Check travel dates",
+          "status": "completed",
+          "completedDateTime": {
+            "dateTime": "2026-11-03T01:30:00",
+            "timeZone": "UTC"
+          },
+          "checklistItems": [],
+          "hasAttachments": false
+        }
+      ]
+    }
+  ]
+}

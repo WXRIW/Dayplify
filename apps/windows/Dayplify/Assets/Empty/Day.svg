@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+ <g transform="translate(30 35) rotate(8) scale(.81)">
+  <path fill="#D9D5D2" d="M3 3H81V74H3Z"/>
+  <path fill="#F8F6F4" d="M0 0H80Q80 51 69 70C48 65 28 75-13 66Q0 51 0 0Z"/>
+  <path fill="#8799D3" d="M0 0h80v15H-.6Z"/>
+  <path d="M13-5v11M31-5v11M49-5v11M67-5v11" stroke="#BDBAB7" stroke-width="5.5" stroke-linecap="round"/>
+ </g>
+ <g transform="translate(105 26) scale(0.9)"><circle r="7" fill="#FFB644"/>
+ <path d="M0-13v-1M9-9l1-1M13 0h1M9 9l1 1M0 13v1M-9 9l-1 1M-13 0h-1M-9-9l-1-1" fill="none" stroke="#FFB644" stroke-width="4.5" stroke-linecap="round"/></g>
+ <path fill="#FFB644" d="M7 73q1 4 3.5 5q-2.5 1 -3.5 5q-1 -4 -3.5 -5q2.5 -1 3.5 -5Z"/>
+ <path fill="#FFB644" d="M15 60q0.8 3.2 2.8 4q-2 0.8 -2.8 4q-0.8 -3.2 -2.8 -4q2 -0.8 2.8 -4Z"/>
+ <path fill="#FFB644" d="M20 98q0.8 3.2 2.8 4q-2 0.8 -2.8 4q-0.8 -3.2 -2.8 -4q2 -0.8 2.8 -4Z"/>
+ <path fill="#FFB644" d="M98 68q1 4 3.5 5q-2.5 1 -3.5 5q-1 -4 -3.5 -5q2.5 -1 3.5 -5Z"/>
+ <path fill="#FFB644" d="M109 50q1.4 5.6 4.9 7q-3.5 1.4 -4.9 7q-1.4 -5.6 -4.9 -7q3.5 -1.4 4.9 -7Z"/>
+</svg>

@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Dayplify · Server administration</title>
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="admin.css">
+  <script type="module" src="admin.js"></script>
+</head>
+<body>
+  <header>
+    <div class="container bar">
+      <div class="brand">
+        <svg viewBox="0 0 64 64" width="36" height="36" aria-hidden="true">
+          <image id="mark" width="64" height="64" href="mark.svg"/>
+        </svg>
+        Dayplify
+        <span data-text="server"></span>
+      </div>
+      <button id="language" class="quiet">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></svg>
+        <span data-text="language"></span>
+      </button>
+      <button id="logout" class="quiet" hidden>
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path id="exit" d="M10 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h5M10 12h11m-5-5 5 5-5 5"/></svg>
+        <span data-text="logout"></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="login">
+    <div class="panel sign-in">
+      <div class="art" aria-hidden="true">
+        <svg viewBox="0 0 460 480" preserveAspectRatio="xMidYMid slice">
+          <defs>
+            <linearGradient id="top" x2=".5" y2="1">
+              <stop stop-color="#cbe6ff"/><stop offset=".52" stop-color="#fff"/><stop offset="1" stop-color="#e1efff"/>
+            </linearGradient>
+            <linearGradient id="side">
+              <stop stop-color="#95c5ff"/><stop offset=".46" stop-color="#5e97f7"/>
+              <stop offset=".54" stop-color="#315fc8"/><stop offset="1" stop-color="#356ddb"/>
+            </linearGradient>
+            <g id="drive">
+              <path fill="url(#side)" d="M110 0v30q0 8 12 14l92 46q16 8 32 0l92-46q12-6 12-14V0Z"/>
+              <path fill="url(#top)" stroke="#f4faff" stroke-width="2" d="M122-11l92-46q16-8 32 0l92 46q24 11 0 22l-92 46q-16 8-32 0l-92-46q-24-11 0-22Z"/>
+              <g fill="none" stroke-linecap="round" stroke-width="6">
+                <path stroke="#3267c7" d="M133 34l53 26"/>
+                <path stroke="#7cffe1" d="M307 44v2m14-9v2"/>
+              </g>
+            </g>
+            <pattern id="grid" width="80" height="40" patternUnits="userSpaceOnUse">
+              <path fill="none" stroke="white" stroke-opacity=".12" d="M0 0l80 40M0 40 80 0"/>
+            </pattern>
+          </defs>
+          <path fill="url(#grid)" d="M0 0h460v480H0z"/>
+          <g fill="none" stroke="#c2eaff" stroke-width="2">
+            <path d="M-10 135l124 62m-124-4 107 54M303 186l135-67m-66 174 100 50M-10 425l138-69m145 23 117 59q10 5 20 0l64-32"/>
+            <path stroke-dasharray="4 6" d="M-10 85l88 44 154-77q9-5 20 0l86 43M-10 385l75-38M316 336l152 76"/>
+          </g>
+          <g fill="#e5f6ff">
+            <circle cx="78" cy="129" r="4"/><circle cx="438" cy="119" r="5"/>
+            <circle cx="400" cy="440" r="4"/><circle cx="97" cy="247" r="4"/>
+          </g>
+          <path fill="#194cc8" fill-opacity=".4" stroke="#baddff" d="M87 274l127-64q16-8 32 0l127 64q24 12 0 24l-127 64q-16 8-32 0L87 298q-24-12 0-24Z"/>
+          <use href="#drive" y="255"/>
+          <use href="#drive" y="209"/>
+          <use href="#drive" y="163"/>
+          <use href="#mark" transform="matrix(1.16 .58 -1.16 .58 230 126)"/>
+          <g transform="translate(351 109) rotate(10)">
+            <rect x="-37" y="-33" width="74" height="74" rx="20" fill="#194ab8" opacity=".36"/>
+            <rect x="-37" y="-37" width="74" height="74" rx="20" fill="url(#top)"/>
+            <path d="M-17-6a18 18 0 0 1 32-4l3 5m0-11v11H7M17 6a18 18 0 0 1-32 4l-3-5m0 11V5h11" fill="none" stroke="#3062e2" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </g>
+          <g transform="translate(95 331) rotate(-10)">
+            <path d="M0-34 30-23V-3Q30 20 0 35Q-30 20-30-3V-23Z" fill="#1eb49a" stroke="#e8ffff" stroke-width="4" stroke-linejoin="round"/>
+            <path d="M-12-1l8 8 16-17" fill="none" stroke="white" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+          </g>
+        </svg>
+      </div>
+      <form id="credentials" autocomplete="off">
+        <h1 data-text="signIn"></h1>
+        <p class="host">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><g id="server"><rect x="2" y="3" width="20" height="7" rx="2"/><rect x="2" y="14" width="20" height="7" rx="2"/><path d="M6 6.5h1M6 17.5h1"/></g></svg>
+          <bdi class="hostname"></bdi>
+        </p>
+        <label for="token" data-text="token"></label>
+        <div class="field">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 14a6 6 0 1 0-3-3l-8 8v3h4v-3h3v-2h1Z"/><circle cx="16" cy="8" r=".9"/></svg>
+          <input id="token" type="password" autocomplete="off" spellcheck="false" autocapitalize="off" required disabled>
+        </div>
+        <noscript>Enable JavaScript to sign in. 请启用 JavaScript 后登录。</noscript>
+        <p id="login-error" role="alert"></p>
+        <button id="submit" class="primary" disabled>
+          <span data-text="enter"></span>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+        </button>
+        <details>
+          <summary data-text="help"></summary>
+          <p data-text="hint"></p>
+        </details>
+      </form>
+    </div>
+  </main>
+
+  <main class="container" id="dashboard" hidden>
+    <div class="bar heading">
+      <div>
+        <h1 id="heading" tabindex="-1" data-text="overview"></h1>
+        <p class="host">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#server"/></svg>
+          <bdi class="hostname"></bdi> <span id="version"></span>
+        </p>
+      </div>
+      <div class="tools">
+        <button id="refresh">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path id="reload" d="M21 4v6h-6M3 20v-6h6M4 9a8.5 8.5 0 0 1 15-2l2 3m-18 4 2 3a8.5 8.5 0 0 0 15-2"/></svg>
+          <span data-text="refresh"></span>
+        </button>
+        <button id="create" class="primary" aria-haspopup="dialog">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M4 12h16"/></svg>
+          <span data-text="create"></span>
+        </button>
+      </div>
+    </div>
+    <p id="error" role="alert"></p>
+    <div class="panel stats">
+      <div>
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><g id="people"><circle cx="9" cy="8" r="4"/><path d="M2 21v-2a5 5 0 0 1 5-5h4a5 5 0 0 1 5 5v2m0-17a4 4 0 0 1 0 8m2 2a5 5 0 0 1 4 5v2"/></g></svg>
+        <div><span data-text="total"></span><strong id="total"></strong><span id="capacity" hidden></span></div>
+      </div>
+      <div>
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="16" height="12" rx="2"/><path d="M6 20h6m-3 0v-4"/><rect x="14" y="9" width="8" height="12" rx="2" fill="var(--tile)"/></svg>
+        <div><span data-text="sessions"></span><strong id="sessions"></strong></div>
+      </div>
+      <div class="status-totals">
+        <div><span data-text="locked"></span><strong id="locked-count"></strong></div>
+        <div><span data-text="disabled"></span><strong id="disabled-count"></strong></div>
+      </div>
+      <div>
+        <div><span id="register-label" data-text="registration"></span><strong id="policy"></strong></div>
+        <button id="registration" role="switch" aria-checked="false" aria-labelledby="register-label"></button>
+      </div>
+    </div>
+    <section class="panel">
+      <div class="bar toolbar">
+        <nav>
+          <button id="accounts" aria-controls="directory" aria-pressed="true">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#people"/></svg>
+            <span data-text="accounts"></span>
+          </button>
+          <button id="activity" aria-controls="history" aria-pressed="false">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4v6h6M3 10a9 9 0 1 1 2 8m7-11v5l3 2"/></svg>
+            <span data-text="activity"></span>
+          </button>
+        </nav>
+        <div class="tools" id="filters">
+          <label class="field">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+            <input type="search" id="search" maxlength="64" autocomplete="off" autocapitalize="off" spellcheck="false" data-label="search" aria-controls="directory">
+          </label>
+          <select id="filter" data-label="status" aria-controls="directory">
+            <option value="" data-text="all"></option>
+            <option value="enabled" data-text="enabled"></option>
+            <option value="disabled" data-text="disabled"></option>
+            <option value="locked" data-text="locked"></option>
+          </select>
+        </div>
+        <p id="retention" data-text="retention" hidden></p>
+      </div>
+      <div id="directory">
+        <table id="account-table" tabindex="-1" aria-labelledby="accounts">
+          <thead>
+            <tr>
+              <th data-text="username"></th>
+              <th data-text="status"></th>
+              <th class="last" data-text="last"></th>
+              <th data-text="count"></th>
+              <th data-text="actions"></th>
+            </tr>
+          </thead>
+          <tbody id="rows"></tbody>
+        </table>
+        <div id="empty" role="status">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#people"/></svg>
+          <h3></h3>
+          <p></p>
+        </div>
+        <div class="bar" id="pagination" hidden>
+          <p id="range" role="status"></p>
+          <form class="tools" id="pages">
+            <button type="button" id="previous" data-label="previous" aria-controls="account-table">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
+            </button>
+            <label class="field">
+              <input id="page" inputmode="numeric" autocomplete="off" pattern="[0-9]+" maxlength="10" required data-label="page">
+            </label>
+            <span id="page-count"></span>
+            <button type="button" id="next" data-label="next" aria-controls="account-table">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+            </button>
+          </form>
+        </div>
+      </div>
+      <div id="history" hidden>
+        <table aria-labelledby="activity">
+          <thead><tr><th data-text="time"></th><th data-text="action"></th><th data-text="target"></th></tr></thead>
+          <tbody id="events"></tbody>
+        </table>
+        <p id="no-activity" role="status" data-text="noActivity" hidden></p>
+      </div>
+    </section>
+    <p id="updated" role="status"></p>
+  </main>
+
+  <template id="row">
+    <tr>
+      <th scope="row"><div class="user"><span class="avatar" aria-hidden="true"></span><span></span></div></th>
+      <td><span class="badge"></span></td>
+      <td class="last"></td>
+      <td></td>
+      <td><button class="manage" aria-haspopup="dialog">
+        <span></span>
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+      </button></td>
+    </tr>
+  </template>
+
+  <dialog id="detail" aria-labelledby="name">
+    <div class="bar detail-header">
+      <span id="initial" class="avatar" aria-hidden="true"></span>
+      <div>
+        <div class="tools">
+          <h2 id="name"></h2>
+          <span class="badge" id="status"></span>
+        </div>
+        <p class="identifier"><span data-text="id"></span> <span id="uuid"></span></p>
+      </div>
+      <button id="close" class="quiet" autofocus data-label="close">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <p id="detail-error" role="alert"></p>
+    <div id="lock" class="bar" hidden>
+      <p id="lock-message"></p>
+      <button id="unlock" data-text="unlock"></button>
+    </div>
+    <dl>
+      <div><dt data-text="created"></dt><dd id="created"></dd></div>
+      <div><dt data-text="last"></dt><dd id="last"></dd></div>
+      <div><dt data-text="database"></dt><dd id="database"></dd></div>
+      <div><dt data-text="attachments"></dt><dd id="attachments"></dd></div>
+    </dl>
+    <div class="tools settings">
+      <button id="reset" aria-haspopup="dialog">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10" width="16" height="12" rx="3"/><path d="M7 10V7a5 5 0 1 1 10 0v3m-5 5v2"/></svg>
+        <span data-text="reset"></span>
+      </button>
+      <button id="change-status" aria-haspopup="dialog">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v9M6 5a9 9 0 1 0 12 0"/></svg>
+        <span></span>
+      </button>
+    </div>
+    <div class="bar session-head">
+      <h3><span data-text="sessions"></span> <span id="session-count"></span></h3>
+      <button class="quiet" id="revoke-all" aria-haspopup="dialog">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#exit"/></svg>
+        <span data-text="revoke"></span>
+      </button>
+    </div>
+    <p id="no-sessions" data-text="noSessions" hidden></p>
+    <ul id="session-list"></ul>
+    <div class="bar detail-footer">
+      <p role="status" id="detail-message"></p>
+      <button id="reload-detail">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#reload"/></svg>
+        <span data-text="refresh"></span>
+      </button>
+    </div>
+  </dialog>
+
+  <dialog id="editor" aria-labelledby="editor-title" aria-describedby="editor-note">
+    <h2 id="editor-title"></h2>
+    <p id="editor-note"></p>
+    <form id="account-form" autocomplete="off" novalidate>
+      <div id="username-group">
+        <label for="username" data-text="username"></label>
+        <div class="field">
+          <input id="username" maxlength="32" autocapitalize="off" spellcheck="false" autocomplete="off" aria-describedby="username-rule" required>
+        </div>
+        <small id="username-rule" data-text="usernameRule"></small>
+      </div>
+      <label for="password" data-text="newPassword"></label>
+      <div class="field"><input id="password" type="password" autocomplete="new-password" aria-describedby="password-rule" required></div>
+      <small id="password-rule" data-text="passwordRule"></small>
+      <label for="repeat" data-text="repeat"></label>
+      <div class="field"><input id="repeat" type="password" autocomplete="new-password" required></div>
+      <p id="form-error" role="alert"></p>
+      <div class="tools dialog-actions">
+        <button id="dismiss" type="button" data-text="cancel"></button>
+        <button id="save" class="primary"></button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="confirmation" aria-labelledby="question" aria-describedby="consequence">
+    <h2 id="question"></h2>
+    <p id="consequence"></p>
+    <div class="tools dialog-actions">
+      <button id="cancel" autofocus data-text="cancel"></button>
+      <button id="confirm" class="primary"></button>
+    </div>
+  </dialog>
+</body>
+</html>

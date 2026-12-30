@@ -1,0 +1,26 @@
+services:
+  server:
+    build: .
+    command: ["serve", "${DAYPLIFY_DATA_DIR:-/data/server}"]
+    environment:
+      - DAYPLIFY_LANG
+      - DAYPLIFY_ADMIN_TOKEN
+      - DAYPLIFY_METRICS_TOKEN
+      - DAYPLIFY_MAX_ACCOUNTS
+      - DAYPLIFY_PASSWORD_WORKERS
+      - DAYPLIFY_TRANSFER_WORKERS
+    ports:
+      - "127.0.0.1:${DAYPLIFY_PORT:-45821}:45821"
+    volumes:
+      - data:/data
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    restart: unless-stopped
+
+volumes:
+  data:
